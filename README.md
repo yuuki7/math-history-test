@@ -78,6 +78,7 @@ Primary texts currently stored, in chronological order:
 - [Lobachevsky, Geometrische Untersuchungen zur Theorie der Parallellinien](texts/01840-lobachevsky-parallels/README.md) (de)
 - [Grassmann, Die lineale Ausdehnungslehre](texts/01844-grassmann-ausdehnungslehre/README.md) (de)
 - [Boole, Laws of Thought](texts/01854-boole-laws-of-thought/README.md) (en)
+- [Cayley, A Memoir on the Theory of Matrices](texts/01858-cayley-matrices/README.md) (en)
 - [Riemann, Über die Anzahl der Primzahlen unter einer gegebenen Größe](texts/01859-riemann-primes/README.md) (de)
 - [Dedekind, Stetigkeit und irrationale Zahlen](texts/01872-dedekind-cuts/README.md) (de, en)
 - [Klein, Vergleichende Betrachtungen über neuere geometrische Forschungen](texts/01872-klein-erlangen/README.md) (de)
