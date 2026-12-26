@@ -2,16 +2,18 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync, readdirSync, statSync } from "node:fs";
 
-const eras = [
-  ["timeline/b20000-b01001.md", -Infinity, -1001],
-  ["timeline/b01000-b00001.md", -1000, -1],
-  ["timeline/00001-00500.md", 1, 500],
-  ["timeline/00501-01000.md", 501, 1000],
-  ["timeline/01001-01500.md", 1001, 1500],
-  ["timeline/01501-01700.md", 1501, 1700],
-  ["timeline/01701-01800.md", 1701, 1800],
-  ["timeline/01801-01900.md", 1801, 1900],
-];
+function eraRange(name) {
+  const m = name.match(/^(b?)(\d{5})-(b?)(\d{5})\.md$/);
+  assert.ok(m, `bad era file name ${name}`);
+  const lo = m[1] ? -Number(m[2]) : Number(m[2]);
+  const hi = m[3] ? -Number(m[4]) : Number(m[4]);
+  // The earliest file is open-ended below (its start year is a representative value).
+  return [lo <= -20000 ? -Infinity : lo, hi];
+}
+const eras = readdirSync("timeline")
+  .filter((name) => name.endsWith(".md"))
+  .map((name) => [`timeline/${name}`, ...eraRange(name)])
+  .sort((a, b) => a[1] - b[1]);
 
 function parse(file) {
   const text = readFileSync(file, "utf8");
