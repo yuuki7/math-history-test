@@ -54,6 +54,9 @@ Primary texts currently stored, in chronological order:
 - [Fourier, Théorie analytique de la chaleur](texts/01822-fourier-heat/README.md) (fr)
 - [Boole, Laws of Thought](texts/01854-boole-laws-of-thought/README.md) (en)
 - [Riemann, Über die Anzahl der Primzahlen unter einer gegebenen Größe](texts/01859-riemann-primes/README.md) (de)
+- [Dedekind, Stetigkeit und irrationale Zahlen](texts/01872-dedekind-cuts/README.md) (de)
+- [Frege, Begriffsschrift](texts/01879-frege-begriffsschrift/README.md) (de)
+- [Peano, Arithmetices principia, nova methodo exposita](texts/01889-peano-arithmetices/README.md) (la)
 - [Hilbert's problems](texts/01900-hilbert-problems/README.md) (en)
 
 Verification: `npm test` checks the Markdown format (chronological order, a primary source on every entry, scope up to 1900, no evaluative wording).
