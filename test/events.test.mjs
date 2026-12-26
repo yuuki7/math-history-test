@@ -50,3 +50,10 @@ test("every event has date_range and dating_basis", () => {
     assert.ok(typeof e.dating_basis === "string" && e.dating_basis.length > 0, e.id);
   }
 });
+
+test("summaries contain no evaluative wording", () => {
+  const banned = ["偉大", "天才", "画期的", "革命的", "最大の", "最高の", "素晴らしい", "驚異的"];
+  for (const e of events) {
+    for (const w of banned) assert.ok(!e.summary.includes(w), `${e.id}: ${w}`);
+  }
+});
