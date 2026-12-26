@@ -95,4 +95,6 @@ Primary texts currently stored, in chronological order:
 - [Poincaré, Analysis situs](texts/01895-poincare-analysis-situs/README.md) (fr)
 - [Hilbert's problems](texts/01900-hilbert-problems/README.md) (en)
 
+Display: the GitHub Pages site is generated from this Markdown by `scripts/build.mjs`; formulas are rendered with MathJax 4 using the Euler font extension (`mathjax-euler`). The Markdown files remain the source of truth.
+
 Verification: `npm test` checks the Markdown format (chronological order, a primary source on every entry, scope up to 1900, no evaluative wording). `npm run coverage` checks a list of major mathematicians against the timeline and fails if any of them has zero mentions; the generated table is [COVERAGE.md](COVERAGE.md).
