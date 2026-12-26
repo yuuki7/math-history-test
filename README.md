@@ -51,6 +51,7 @@ Primary texts currently stored, in chronological order:
 - [al-Kashi, Key to Arithmetic](texts/01427-al-kashi-key-to-arithmetic/README.md) (ar)
 - [Regiomontanus, De triangulis omnimodis](texts/01464-regiomontanus-triangulis/README.md) (la)
 - [Cardano, Ars Magna](texts/01545-cardano-ars-magna/README.md) (la)
+- [Viète, In artem analyticam isagoge](texts/01591-viete-isagoge/README.md) (la)
 - [Kepler, Astronomia nova](texts/01609-kepler-astronomia-nova/README.md) (la)
 - [Napier, Mirifici logarithmorum canonis descriptio](texts/01614-napier-logarithms/README.md) (la)
 - [Descartes, La Géométrie](texts/01637-descartes-geometrie/README.md) (fr)
