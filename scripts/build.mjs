@@ -6,7 +6,7 @@ const esc = (s) =>
 
 const rows = data.events
   .map(
-    (e) => `      <tr id="${esc(e.id)}">
+    (e) => `      <tr id="${esc(e.id)}" data-region="${esc(e.region)}" data-year="${e.year}">
         <td>${esc(e.date_range)}<br><small>${esc(e.dating_basis)}</small></td>
         <td>${esc(e.title)}</td>
         <td>${esc(e.region)}</td>
@@ -32,12 +32,23 @@ th, td { border: 1px solid #999; padding: 0.4rem 0.6rem; text-align: left; verti
 <h1>${esc(data.title)}</h1>
 <p>${esc(data.description)}</p>
 <p>収録 ${data.events.length} 件。データ本体は <a href="events.json">events.json</a>。</p>
+<p><label>地域で絞る: <select id="region"><option value="">全て</option></select></label></p>
 <table>
 <thead><tr><th>年代</th><th>事項</th><th>地域</th><th>概要</th><th>出典</th></tr></thead>
 <tbody>
 ${rows}
 </tbody>
 </table>
+<script>
+const sel = document.getElementById("region");
+const regions = [...new Set([...document.querySelectorAll("tr[data-region]")].map((r) => r.dataset.region))];
+for (const r of regions) { const o = document.createElement("option"); o.value = r; o.textContent = r; sel.append(o); }
+sel.addEventListener("change", () => {
+  for (const row of document.querySelectorAll("tr[data-region]")) {
+    row.style.display = !sel.value || row.dataset.region === sel.value ? "" : "none";
+  }
+});
+</script>
 </body>
 </html>
 `;
