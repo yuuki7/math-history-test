@@ -38,7 +38,15 @@ const people = [
   "Daniel Bernoulli", "Stirling", "Laplace", "Fourier", "Poisson", "Weierstrass",
   "Heine", "Bolzano", "Abel", "Sturm", "Liouville", "Serret", "Jordan",
   "Sylvester", "Maxwell", "Gibbs", "Heaviside", "Kronecker", "Minkowski",
-  "Hadamard", "de la Vallée Poussin",
+  "Hadamard", "de la Vallée Poussin", "Thales", "Anaximander", "Hippias", "Archimedes",
+  "Serenus", "Eutocius", "Simplicius", "Anthemius", "Isidore of Miletus",
+  "Brahmagupta", "Sridhara", "Padmanabha", "Narayana", "Parameshvara",
+  "al-Karaji", "al-Samawal", "Ibn al-Banna", "al-Qalasadi", "Jamshid al-Kashi",
+  "Copernicus", "Tycho Brahe", "Galileo", "Cavalieri", "Torricelli", "Roberval",
+  "Fermat", "Mersenne", "Desargues", "Pascal", "Huygens", "Barrow", "Gregory",
+  "Taylor", "Maclaurin", "d'Alembert", "Clairaut", "Bézout", "Condorcet",
+  "Laplace", "Monge", "Carnot", "Poncelet", "Chasles", "Plücker", "Steiner",
+  "von Staudt", "Riemann", "Beltrami", "Christoffel", "Ricci", "Levi-Civita",
 ];
 
 const timeline = readdirSync("timeline")

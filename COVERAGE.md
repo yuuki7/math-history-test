@@ -6,7 +6,7 @@ the script as coverage extends. Do not remove names to make it pass.
 
 | Person | Mentions in timeline | Entries headed by this person |
 |---|---|---|
-| Pythagoras | 5 | 0 |
+| Pythagoras | 6 | 0 |
 | Philolaus | 2 | 0 |
 | Hippocrates of Chios | 3 | 1 |
 | Plato | 6 | 1 |
@@ -74,12 +74,12 @@ the script as coverage extends. Do not remove names to make it pass.
 | Napier | 3 | 1 |
 | Kepler | 3 | 1 |
 | Descartes | 7 | 1 |
-| Fermat | 18 | 3 |
+| Fermat | 19 | 3 |
 | Galileo | 2 | 1 |
-| Pascal | 5 | 1 |
+| Pascal | 6 | 1 |
 | Wallis | 2 | 1 |
 | Huygens | 4 | 1 |
-| Leibniz | 3 | 1 |
+| Leibniz | 4 | 1 |
 | Newton | 2 | 1 |
 | Jacob Bernoulli | 4 | 1 |
 | de Moivre | 4 | 1 |
@@ -106,7 +106,7 @@ the script as coverage extends. Do not remove names to make it pass.
 | Grassmann | 2 | 1 |
 | Boole | 4 | 1 |
 | Cayley | 4 | 1 |
-| Riemann | 7 | 1 |
+| Riemann | 9 | 1 |
 | Dedekind | 8 | 1 |
 | Klein | 4 | 1 |
 | Cantor | 6 | 1 |
@@ -168,3 +168,54 @@ the script as coverage extends. Do not remove names to make it pass.
 | Minkowski | 5 | 1 |
 | Hadamard | 1 | 0 |
 | de la Vallée Poussin | 1 | 0 |
+| Thales | 1 | 0 |
+| Anaximander | 1 | 0 |
+| Hippias | 1 | 0 |
+| Archimedes | 6 | 1 |
+| Serenus | 1 | 0 |
+| Eutocius | 2 | 0 |
+| Simplicius | 2 | 0 |
+| Anthemius | 1 | 0 |
+| Isidore of Miletus | 1 | 0 |
+| Brahmagupta | 2 | 1 |
+| Sridhara | 1 | 0 |
+| Padmanabha | 1 | 0 |
+| Narayana | 1 | 0 |
+| Parameshvara | 1 | 0 |
+| al-Karaji | 3 | 1 |
+| al-Samawal | 2 | 1 |
+| Ibn al-Banna | 1 | 0 |
+| al-Qalasadi | 1 | 0 |
+| Jamshid al-Kashi | 2 | 1 |
+| Copernicus | 1 | 0 |
+| Tycho Brahe | 2 | 0 |
+| Galileo | 2 | 1 |
+| Cavalieri | 3 | 1 |
+| Torricelli | 2 | 0 |
+| Roberval | 1 | 0 |
+| Fermat | 19 | 3 |
+| Mersenne | 2 | 0 |
+| Desargues | 4 | 1 |
+| Pascal | 6 | 1 |
+| Huygens | 4 | 1 |
+| Barrow | 1 | 0 |
+| Gregory | 1 | 0 |
+| Taylor | 2 | 0 |
+| Maclaurin | 1 | 0 |
+| d'Alembert | 1 | 0 |
+| Clairaut | 2 | 0 |
+| Bézout | 1 | 0 |
+| Condorcet | 1 | 0 |
+| Laplace | 1 | 0 |
+| Monge | 3 | 1 |
+| Carnot | 2 | 0 |
+| Poncelet | 1 | 0 |
+| Chasles | 1 | 0 |
+| Plücker | 1 | 0 |
+| Steiner | 2 | 0 |
+| von Staudt | 1 | 0 |
+| Riemann | 9 | 1 |
+| Beltrami | 1 | 0 |
+| Christoffel | 1 | 0 |
+| Ricci | 5 | 1 |
+| Levi-Civita | 3 | 1 |
