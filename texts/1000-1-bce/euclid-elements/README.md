@@ -8,3 +8,6 @@ Greek text (Heiberg's critical edition) and English translation (Heath, 1908), b
 - Book IV: [Greek](book-04-greek.md) / [English](book-04-english.md)
 - Book V: [Greek](book-05-greek.md) / [English](book-05-english.md)
 - Book VI: [Greek](book-06-greek.md) / [English](book-06-english.md)
+- Book VII: [Greek](book-07-greek.md) / [English](book-07-english.md)
+- Book VIII: [Greek](book-08-greek.md) / [English](book-08-english.md)
+- Book IX: [Greek](book-09-greek.md) / [English](book-09-english.md)
