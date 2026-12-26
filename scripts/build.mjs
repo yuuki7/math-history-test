@@ -1,4 +1,5 @@
-import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, statSync } from "node:fs";
+import { dirname } from "node:path";
 
 // Minimal Markdown-to-HTML for this repository's own files:
 // headings, paragraphs, bullet lists, links, bold, italic.
@@ -44,12 +45,22 @@ ${render(md)}
 `;
 }
 
-mkdirSync("dist/timeline", { recursive: true });
-writeFileSync("dist/index.html", page("History of mathematics", readFileSync("README.md", "utf8")));
-for (const f of readdirSync("timeline")) {
-  if (!f.endsWith(".md")) continue;
-  const md = readFileSync(`timeline/${f}`, "utf8");
+rmSync("dist", { recursive: true, force: true });
+function emit(srcPath, outPath) {
+  const md = readFileSync(srcPath, "utf8");
   const title = md.split("\n")[0].replace(/^# /, "");
-  writeFileSync(`dist/timeline/${f.replace(/\.md$/, ".html")}`, page(title, md));
+  mkdirSync(dirname(outPath), { recursive: true });
+  writeFileSync(outPath, page(title, md));
+}
+emit("README.md", "dist/index.html");
+for (const dir of ["timeline", "texts"]) {
+  const walk = (d) => {
+    for (const f of readdirSync(d)) {
+      const p = `${d}/${f}`;
+      if (statSync(p).isDirectory()) walk(p);
+      else if (f.endsWith(".md")) emit(p, `dist/${p.replace(/\.md$/, ".html")}`);
+    }
+  };
+  walk(dir);
 }
 console.log("built dist/ from Markdown");
