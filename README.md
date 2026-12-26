@@ -17,4 +17,33 @@ The timeline is split by era so that no single file grows without bound:
 
 Primary texts are stored under `texts/`, one directory per work, named with a five-digit year prefix (`b00300-` for 300 BCE, `00820-` for 820 CE, `b20000-` for 20000 BCE), with a subdirectory per language (`el/`, `en/`, `zh/`, and so on) inside. The original-language text is included where obtainable, together with an English translation where a public-domain or free-license one exists; each file states its edition, translator, source and license.
 
+Primary texts currently stored, in chronological order:
+
+- [Plimpton 322](texts/b01800-plimpton-322/README.md) (akk, en)
+- [YBC 7289](texts/b01700-ybc-7289/README.md) (akk, en)
+- [Baudhayana Sulbasutra](texts/b00800-baudhayana-sulbasutra/README.md) (sa)
+- [Mozi, Canon and Explanations](texts/b00400-mozi-canon/README.md) (zh)
+- [Autolycus, On the Moving Sphere](texts/b00310-autolycus-moving-sphere/README.md) (el)
+- [Euclid, Elements](texts/b00300-euclid-elements/README.md) (el, en)
+- [Archimedes, works](texts/b00250-archimedes-works/README.md) (el)
+- [Apollonius, Conics](texts/b00200-apollonius-conics/README.md) (el)
+- [Pingala, Chandahshastra](texts/b00200-pingala-chandahshastra/README.md) (sa)
+- [Nine Chapters on the Mathematical Art](texts/00100-nine-chapters/README.md) (zh)
+- [Zhoubi Suanjing](texts/00100-zhoubi-suanjing/README.md) (zh)
+- [Sunzi Suanjing](texts/00400-sunzi-suanjing/README.md) (zh)
+- [Aryabhata, Aryabhatiya](texts/00499-aryabhatiya/README.md) (sa)
+- [Wang Xiaotong, Jigu Suanjing](texts/00626-jigu-suanjing/README.md) (zh)
+- [Brahmagupta, Brahma-sphuta-siddhanta](texts/00628-brahma-sphuta-siddhanta/README.md) (sa)
+- [al-Khwarizmi, Algebra](texts/00830-al-khwarizmi-algebra/README.md) (ar)
+- [Li Ye, Ceyuan Haijing](texts/01248-ceyuan-haijing/README.md) (zh)
+- [Descartes, La Géométrie](texts/01637-descartes-geometrie/README.md) (fr)
+- [Galileo, Discorsi](texts/01638-galileo-discorsi/README.md) (it)
+- [Pascal, Traité du triangle arithmétique](texts/01654-pascal-triangle/README.md) (fr)
+- [Newton, Principia](texts/01687-newton-principia/README.md) (en, la)
+- [Cauchy, Cours d'analyse](texts/01821-cauchy-cours-analyse/README.md) (fr)
+- [Fourier, Théorie analytique de la chaleur](texts/01822-fourier-heat/README.md) (fr)
+- [Boole, Laws of Thought](texts/01854-boole-laws-of-thought/README.md) (en)
+- [Riemann, Über die Anzahl der Primzahlen unter einer gegebenen Größe](texts/01859-riemann-primes/README.md) (de)
+- [Hilbert's problems](texts/01900-hilbert-problems/README.md) (en)
+
 Verification: `npm test` checks the Markdown format (chronological order, a primary source on every entry, scope up to 1900, no evaluative wording).
