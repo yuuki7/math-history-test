@@ -6,14 +6,14 @@ Scope: years up to and including 1900, with the current focus on antiquity. Not 
 
 The timeline is split by era so that no single file grows without bound:
 
-- [Before 1000 BCE](timeline/before-1000-bce.md)
-- [1000–1 BCE](timeline/1000-1-bce.md)
-- [1–500](timeline/1-500.md)
-- [501–1000](timeline/501-1000.md)
-- [1001–1500](timeline/1001-1500.md)
-- [1501–1700](timeline/1501-1700.md)
-- [1701–1800](timeline/1701-1800.md)
-- [1801–1900](timeline/1801-1900.md)
+- [Before 1000 BCE](timeline/b20000-b01001.md)
+- [1000–1 BCE](timeline/b01000-b00001.md)
+- [1–500](timeline/00001-00500.md)
+- [501–1000](timeline/00501-01000.md)
+- [1001–1500](timeline/01001-01500.md)
+- [1501–1700](timeline/01501-01700.md)
+- [1701–1800](timeline/01701-01800.md)
+- [1801–1900](timeline/01801-01900.md)
 
 Primary texts are stored under `texts/`, one directory per work, named with a five-digit year prefix (`b00300-` for 300 BCE, `00820-` for 820 CE, `b20000-` for 20000 BCE), with a subdirectory per language (`el/`, `en/`, `zh/`, and so on) inside. The original-language text is included where obtainable, together with an English translation where a public-domain or free-license one exists; each file states its edition, translator, source and license.
 

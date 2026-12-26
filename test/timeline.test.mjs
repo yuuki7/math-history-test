@@ -3,14 +3,14 @@ import assert from "node:assert/strict";
 import { readFileSync, existsSync, readdirSync, statSync } from "node:fs";
 
 const eras = [
-  ["timeline/before-1000-bce.md", -Infinity, -1001],
-  ["timeline/1000-1-bce.md", -1000, -1],
-  ["timeline/1-500.md", 1, 500],
-  ["timeline/501-1000.md", 501, 1000],
-  ["timeline/1001-1500.md", 1001, 1500],
-  ["timeline/1501-1700.md", 1501, 1700],
-  ["timeline/1701-1800.md", 1701, 1800],
-  ["timeline/1801-1900.md", 1801, 1900],
+  ["timeline/b20000-b01001.md", -Infinity, -1001],
+  ["timeline/b01000-b00001.md", -1000, -1],
+  ["timeline/00001-00500.md", 1, 500],
+  ["timeline/00501-01000.md", 501, 1000],
+  ["timeline/01001-01500.md", 1001, 1500],
+  ["timeline/01501-01700.md", 1501, 1700],
+  ["timeline/01701-01800.md", 1701, 1800],
+  ["timeline/01801-01900.md", 1801, 1900],
 ];
 
 function parse(file) {
