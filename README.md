@@ -84,6 +84,7 @@ Primary texts currently stored, in chronological order:
 - [Klein, Vergleichende Betrachtungen über neuere geometrische Forschungen](texts/01872-klein-erlangen/README.md) (de)
 - [Frege, Begriffsschrift](texts/01879-frege-begriffsschrift/README.md) (de)
 - [Peano, Arithmetices principia, nova methodo exposita](texts/01889-peano-arithmetices/README.md) (la)
+- [Poincaré, Analysis situs](texts/01895-poincare-analysis-situs/README.md) (fr)
 - [Hilbert's problems](texts/01900-hilbert-problems/README.md) (en)
 
 Verification: `npm test` checks the Markdown format (chronological order, a primary source on every entry, scope up to 1900, no evaluative wording).
