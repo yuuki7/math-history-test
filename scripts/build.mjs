@@ -17,7 +17,7 @@ const rows = data.events
   .join("\n");
 
 const html = `<!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -31,10 +31,10 @@ th, td { border: 1px solid #999; padding: 0.4rem 0.6rem; text-align: left; verti
 <body>
 <h1>${esc(data.title)}</h1>
 <p>${esc(data.description)}</p>
-<p>収録 ${data.events.length} 件。データ本体は <a href="events.json">events.json</a>。</p>
-<p><label>地域で絞る: <select id="region"><option value="">全て</option></select></label></p>
+<p>${data.events.length} entries. The data itself is in <a href="events.json">events.json</a>。</p>
+<p><label>Filter by region: <select id="region"><option value="">All</option></select></label></p>
 <table>
-<thead><tr><th>年代</th><th>事項</th><th>地域</th><th>概要</th><th>出典</th></tr></thead>
+<thead><tr><th>Date</th><th>Event</th><th>Region</th><th>Summary</th><th>Source</th></tr></thead>
 <tbody>
 ${rows}
 </tbody>
