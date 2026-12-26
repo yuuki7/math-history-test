@@ -1,0 +1,92 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, existsSync } from "node:fs";
+
+const eras = [
+  ["timeline/before-1000-bce.md", -Infinity, -1001],
+  ["timeline/1000-1-bce.md", -1000, -1],
+  ["timeline/1-500.md", 1, 500],
+  ["timeline/501-1000.md", 501, 1000],
+  ["timeline/1001-1500.md", 1001, 1500],
+  ["timeline/1501-1700.md", 1501, 1700],
+  ["timeline/1701-1800.md", 1701, 1800],
+  ["timeline/1801-1900.md", 1801, 1900],
+];
+
+function parse(file) {
+  const text = readFileSync(file, "utf8");
+  const entries = [];
+  for (const block of text.split(/^## /m).slice(1)) {
+    const heading = block.split("\n")[0];
+    const m = heading.match(/^(?:c\. )?(\d+)( BCE)? — (.+)$/);
+    assert.ok(m, `${file}: bad heading "${heading}"`);
+    const year = m[2] ? -Number(m[1]) : Number(m[1]);
+    const fields = {};
+    for (const line of block.split("\n").slice(1)) {
+      const f = line.match(/^- ([A-Za-z ]+): (.+)$/);
+      if (f) fields[f[1]] = f[2];
+    }
+    entries.push({ file, heading, year, title: m[3], fields, block });
+  }
+  return entries;
+}
+
+const all = eras.flatMap(([file]) => parse(file));
+
+test("every era file exists and is linked from README", () => {
+  const readme = readFileSync("README.md", "utf8");
+  for (const [file] of eras) {
+    assert.ok(existsSync(file), file);
+    assert.ok(readme.includes(`](${file})`), `README does not link ${file}`);
+  }
+});
+
+test("entries are in chronological order overall", () => {
+  assert.ok(all.length > 0);
+  for (let i = 1; i < all.length; i++) {
+    assert.ok(all[i - 1].year <= all[i].year, `${all[i - 1].heading} > ${all[i].heading}`);
+  }
+});
+
+test("every entry lies within its era file and scope up to 1900", () => {
+  for (const [file, lo, hi] of eras) {
+    for (const e of parse(file)) {
+      assert.ok(e.year >= lo && e.year <= hi, `${e.heading} not in ${file}`);
+      assert.ok(e.year <= 1900, e.heading);
+    }
+  }
+});
+
+test("every entry has region, date range, dating basis, summary, primary source", () => {
+  for (const e of all) {
+    for (const k of ["Region", "Date range", "Dating basis", "Summary", "Primary source"]) {
+      assert.ok(e.fields[k] && e.fields[k].length > 0, `${e.heading}: missing ${k}`);
+    }
+  }
+});
+
+test("no secondary-source websites are cited", () => {
+  for (const e of all) {
+    assert.ok(!/MacTutor|Wikipedia|UNESCO/i.test(e.fields["Primary source"]), e.heading);
+    for (const url of e.block.match(/https:\/\/[^\s)]+/g) ?? []) {
+      assert.ok(!/mathshistory|wikipedia/i.test(url), `${e.heading}: ${url}`);
+    }
+  }
+});
+
+test("summaries contain no evaluative wording", () => {
+  const banned = ["greatest", "genius", "revolutionary", "groundbreaking", "remarkable", "brilliant", "famous"];
+  for (const e of all) {
+    for (const w of banned) {
+      assert.ok(!e.fields.Summary.toLowerCase().includes(w), `${e.heading}: ${w}`);
+    }
+  }
+});
+
+test("timeline and README are in English (no CJK characters)", () => {
+  const cjk = /[぀-ヿ㐀-鿿]/;
+  assert.ok(!cjk.test(readFileSync("README.md", "utf8")), "README.md");
+  for (const [file] of eras) {
+    assert.ok(!cjk.test(readFileSync(file, "utf8")), file);
+  }
+});
