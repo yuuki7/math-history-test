@@ -95,4 +95,4 @@ Primary texts currently stored, in chronological order:
 - [Poincaré, Analysis situs](texts/01895-poincare-analysis-situs/README.md) (fr)
 - [Hilbert's problems](texts/01900-hilbert-problems/README.md) (en)
 
-Verification: `npm test` checks the Markdown format (chronological order, a primary source on every entry, scope up to 1900, no evaluative wording).
+Verification: `npm test` checks the Markdown format (chronological order, a primary source on every entry, scope up to 1900, no evaluative wording). `npm run coverage` checks a list of major mathematicians against the timeline and fails if any of them has zero mentions; the generated table is [COVERAGE.md](COVERAGE.md).
