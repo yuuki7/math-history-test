@@ -26,7 +26,7 @@ Primary texts currently stored, in chronological order:
 - [Aristotle, Prior Analytics](texts/b00350-aristotle-prior-analytics/README.md) (el, en)
 - [Autolycus, On the Moving Sphere](texts/b00310-autolycus-moving-sphere/README.md) (el)
 - [Euclid, Elements](texts/b00300-euclid-elements/README.md) (el, en)
-- [Archimedes, works](texts/b00250-archimedes-works/README.md) (el)
+- [Archimedes, works](texts/b00250-archimedes-works/README.md) (el, en)
 - [Apollonius, Conics](texts/b00200-apollonius-conics/README.md) (el)
 - [Pingala, Chandahshastra](texts/b00200-pingala-chandahshastra/README.md) (sa)
 - [Heron of Alexandria, Metrica](texts/00060-heron-metrica/README.md) (el)

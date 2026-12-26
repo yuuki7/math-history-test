@@ -1,6 +1,6 @@
 # Archimedes, works — primary text
 
-Greek texts in `el/` (Mugler edition, First1KGreek transcription, CC BY-SA 4.0). English translation (Heath, 1897, public domain) not yet added.
+Greek texts in `el/` (Mugler edition, First1KGreek transcription, CC BY-SA 4.0). English translation (Heath, 1897, public domain, scan OCR): [en/text.md](en/text.md).
 
 - On the Sphere and Cylinder: [Greek](el/on-sphere-and-cylinder.md)
 - Measurement of a Circle: [Greek](el/measurement-of-a-circle.md)
