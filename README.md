@@ -38,6 +38,7 @@ Primary texts currently stored, in chronological order:
 - [Brahmagupta, Brahma-sphuta-siddhanta](texts/00628-brahma-sphuta-siddhanta/README.md) (sa)
 - [al-Khwarizmi, Algebra](texts/00830-al-khwarizmi-algebra/README.md) (ar)
 - [Li Ye, Ceyuan Haijing](texts/01248-ceyuan-haijing/README.md) (zh)
+- [Zhu Shijie, Siyuan Yujian](texts/01303-siyuan-yujian/README.md) (zh)
 - [Descartes, La Géométrie](texts/01637-descartes-geometrie/README.md) (fr)
 - [Galileo, Discorsi](texts/01638-galileo-discorsi/README.md) (it)
 - [Pascal, Traité du triangle arithmétique](texts/01654-pascal-triangle/README.md) (fr)
