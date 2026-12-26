@@ -44,6 +44,7 @@ Primary texts currently stored, in chronological order:
 - [Galileo, Discorsi](texts/01638-galileo-discorsi/README.md) (it)
 - [Pascal, Traité du triangle arithmétique](texts/01654-pascal-triangle/README.md) (fr)
 - [Newton, Principia](texts/01687-newton-principia/README.md) (en, la)
+- [Lagrange, Mécanique analytique](texts/01788-lagrange-mecanique/README.md) (fr)
 - [Cauchy, Cours d'analyse](texts/01821-cauchy-cours-analyse/README.md) (fr)
 - [Fourier, Théorie analytique de la chaleur](texts/01822-fourier-heat/README.md) (fr)
 - [Boole, Laws of Thought](texts/01854-boole-laws-of-thought/README.md) (en)
