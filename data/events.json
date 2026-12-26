@@ -114,6 +114,34 @@
       "dating_basis": "伝承に基づく推定"
     },
     {
+      "id": "eratosthenes",
+      "year": -240,
+      "year_label": "紀元前240年頃",
+      "date_range": "紀元前276–194年頃（生涯）",
+      "dating_basis": "生涯年代の推定",
+      "title": "エラトステネスの地球測定",
+      "region": "ギリシャ",
+      "summary": "2地点の影の角度差から地球の周長を推定したと伝えられる。素数を篩い分ける方法にも名が残る。",
+      "source": {
+        "name": "MacTutor, Eratosthenes of Cyrene",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/"
+      }
+    },
+    {
+      "id": "apollonius-conics",
+      "year": -200,
+      "year_label": "紀元前200年頃",
+      "date_range": "紀元前262–190年頃（生涯）",
+      "dating_basis": "生涯年代の推定",
+      "title": "アポロニウス『円錐曲線論』",
+      "region": "ギリシャ",
+      "summary": "楕円・放物線・双曲線の名称と性質を体系的に扱う全8巻の書。",
+      "source": {
+        "name": "MacTutor, Apollonius of Perga",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/"
+      }
+    },
+    {
       "id": "hipparchus",
       "year": -140,
       "year_label": "紀元前140年頃",
@@ -125,6 +153,20 @@
       "source": {
         "name": "MacTutor, Hipparchus of Rhodes",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hipparchus/"
+      }
+    },
+    {
+      "id": "heron",
+      "year": 60,
+      "year_label": "60年頃",
+      "date_range": "1世紀頃",
+      "dating_basis": "生涯年代の推定",
+      "title": "ヘロンの公式",
+      "region": "ギリシャ",
+      "summary": "三角形の3辺から面積を求める公式を含む著作『メトリカ』が残る。",
+      "source": {
+        "name": "MacTutor, Heron of Alexandria",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Heron/"
       }
     },
     {
@@ -240,6 +282,34 @@
       "dating_basis": "成立年代の推定"
     },
     {
+      "id": "al-karaji",
+      "year": 1010,
+      "year_label": "1010年頃",
+      "date_range": "953–1029年頃（生涯）",
+      "dating_basis": "生涯年代の推定",
+      "title": "カラジーの二項係数",
+      "region": "イスラーム世界",
+      "summary": "二項係数の表と数学的帰納法に相当する議論を含む著作が残る。",
+      "source": {
+        "name": "MacTutor, Abu Bakr ibn Muhammad ibn al-Husayn Al-Karaji",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Karaji/"
+      }
+    },
+    {
+      "id": "ibn-al-haytham",
+      "year": 1020,
+      "year_label": "1020年頃",
+      "date_range": "965–1040年頃（生涯）",
+      "dating_basis": "生涯年代の推定",
+      "title": "イブン・アル＝ハイサム『光学の書』",
+      "region": "イスラーム世界",
+      "summary": "光学と幾何学を扱う書。4乗和の公式に相当する結果を含む。",
+      "source": {
+        "name": "MacTutor, Abu Ali al-Hasan ibn al-Haytham",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/"
+      }
+    },
+    {
       "id": "omar-khayyam",
       "year": 1070,
       "year_label": "1070年頃",
@@ -296,6 +366,20 @@
       }
     },
     {
+      "id": "nasir-al-din-tusi",
+      "year": 1260,
+      "year_label": "1260年頃",
+      "date_range": "1201–1274年（生涯）",
+      "dating_basis": "生涯年代",
+      "title": "ナスィールッディーン・トゥースィーの三角法",
+      "region": "イスラーム世界",
+      "summary": "三角法を天文学から独立した分野として扱う著作が残る。",
+      "source": {
+        "name": "MacTutor, Nasir al-Din al-Tusi",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Nasir/"
+      }
+    },
+    {
       "id": "madhava",
       "year": 1400,
       "year_label": "1400年頃",
@@ -322,6 +406,34 @@
       "year_label": "1545年",
       "date_range": "1545年",
       "dating_basis": "出版年"
+    },
+    {
+      "id": "napier-logarithms",
+      "year": 1614,
+      "year_label": "1614年",
+      "date_range": "1614年",
+      "dating_basis": "出版年",
+      "title": "ネイピアの対数",
+      "region": "スコットランド",
+      "summary": "『驚異の対数表の記述』を出版し、対数の表と定義を示した。",
+      "source": {
+        "name": "MacTutor, John Napier",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Napier/"
+      }
+    },
+    {
+      "id": "kepler-laws",
+      "year": 1619,
+      "year_label": "1619年",
+      "date_range": "1609年・1619年",
+      "dating_basis": "出版年",
+      "title": "ケプラーの法則",
+      "region": "ドイツ",
+      "summary": "惑星運動に関する3法則を1609年と1619年の著作で発表した。",
+      "source": {
+        "name": "MacTutor, Johannes Kepler",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/"
+      }
     },
     {
       "id": "descartes-geometrie",
@@ -352,6 +464,20 @@
       "dating_basis": "書き込み年代の推定。公表は1670年の息子による出版"
     },
     {
+      "id": "pascal-triangle",
+      "year": 1654,
+      "year_label": "1654年",
+      "date_range": "1654年",
+      "dating_basis": "執筆年。出版は1665年",
+      "title": "パスカルの三角形と確率",
+      "region": "フランス",
+      "summary": "二項係数の表に関する論考と、フェルマーとの往復書簡による確率の計算が残る。",
+      "source": {
+        "name": "MacTutor, Blaise Pascal",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/"
+      }
+    },
+    {
       "id": "seki-takakazu",
       "year": 1683,
       "year_label": "1683年",
@@ -364,6 +490,20 @@
       },
       "date_range": "1642–1708年（生涯）",
       "dating_basis": "生涯年代。1683年は『解伏題之法』の年"
+    },
+    {
+      "id": "leibniz-calculus",
+      "year": 1684,
+      "year_label": "1684年",
+      "date_range": "1684年",
+      "dating_basis": "論文の年",
+      "title": "ライプニッツの微積分法公刊",
+      "region": "ドイツ",
+      "summary": "微分法に関する論文を学術誌に発表した。積分記号と微分の記法はこの系統に由来する。",
+      "source": {
+        "name": "MacTutor, Gottfried Wilhelm von Leibniz",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/"
+      }
     },
     {
       "id": "newton-principia",
@@ -408,6 +548,20 @@
       "dating_basis": "出版年"
     },
     {
+      "id": "lagrange-mecanique",
+      "year": 1788,
+      "year_label": "1788年",
+      "date_range": "1788年",
+      "dating_basis": "出版年",
+      "title": "ラグランジュ『解析力学』",
+      "region": "フランス",
+      "summary": "力学を解析的な形式で展開する書。変分法の定式化を含む。",
+      "source": {
+        "name": "MacTutor, Joseph-Louis Lagrange",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/"
+      }
+    },
+    {
       "id": "gauss-disquisitiones",
       "region": "ドイツ",
       "source": {
@@ -422,6 +576,20 @@
       "dating_basis": "出版年"
     },
     {
+      "id": "cauchy-analysis",
+      "year": 1821,
+      "year_label": "1821年",
+      "date_range": "1821年",
+      "dating_basis": "出版年",
+      "title": "コーシー『解析教程』",
+      "region": "フランス",
+      "summary": "極限の概念を用いて連続性・微分・積分を定義する教科書。",
+      "source": {
+        "name": "MacTutor, Augustin-Louis Cauchy",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/"
+      }
+    },
+    {
       "id": "fourier-heat",
       "year": 1822,
       "year_label": "1822年",
@@ -434,6 +602,20 @@
       },
       "date_range": "1822年",
       "dating_basis": "出版年"
+    },
+    {
+      "id": "abel-equations",
+      "year": 1824,
+      "year_label": "1824年",
+      "date_range": "1824年",
+      "dating_basis": "出版年",
+      "title": "アーベルの五次方程式",
+      "region": "ノルウェー",
+      "summary": "一般の五次方程式が冪根で解けない事を示す論文を自費出版した。",
+      "source": {
+        "name": "MacTutor, Niels Henrik Abel",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Abel/"
+      }
     },
     {
       "id": "lobachevsky-geometry",
@@ -464,6 +646,20 @@
       "dating_basis": "原稿は死後1846年に出版"
     },
     {
+      "id": "hamilton-quaternions",
+      "year": 1843,
+      "year_label": "1843年",
+      "date_range": "1843年",
+      "dating_basis": "発表年",
+      "title": "ハミルトンの四元数",
+      "region": "アイルランド",
+      "summary": "四元数の乗法規則を1843年に見出し、発表した。",
+      "source": {
+        "name": "MacTutor, William Rowan Hamilton",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hamilton/"
+      }
+    },
+    {
       "id": "boolean-algebra",
       "year": 1854,
       "year_label": "1854年",
@@ -490,6 +686,34 @@
       "year_label": "1859年",
       "date_range": "1859年",
       "dating_basis": "講演・論文の年"
+    },
+    {
+      "id": "dedekind-cuts",
+      "year": 1872,
+      "year_label": "1872年",
+      "date_range": "1872年",
+      "dating_basis": "出版年",
+      "title": "デーデキントの切断",
+      "region": "ドイツ",
+      "summary": "有理数の切断により実数を構成する方法を示す小冊子を出版した。",
+      "source": {
+        "name": "MacTutor, Julius Wilhelm Richard Dedekind",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Dedekind/"
+      }
+    },
+    {
+      "id": "klein-erlangen",
+      "year": 1872,
+      "year_label": "1872年",
+      "date_range": "1872年",
+      "dating_basis": "講演の年",
+      "title": "クラインのエルランゲン・プログラム",
+      "region": "ドイツ",
+      "summary": "幾何学を変換群のもとで不変な性質の研究として捉える講演を行った。",
+      "source": {
+        "name": "MacTutor, Christian Felix Klein",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Klein/"
+      }
     },
     {
       "id": "cantor-set-theory",
