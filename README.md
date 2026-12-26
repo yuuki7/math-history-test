@@ -30,6 +30,7 @@ Primary texts currently stored, in chronological order:
 - [YBC 7289](texts/b01700-ybc-7289/README.md) (akk, en)
 - [Baudhayana Sulbasutra](texts/b00800-baudhayana-sulbasutra/README.md) (sa)
 - [Mozi, Canon and Explanations](texts/b00400-mozi-canon/README.md) (zh)
+- [Plato, Meno, Theaetetus, Timaeus](texts/b00380-plato-dialogues/README.md) (el, en)
 - [Aristotle, Prior Analytics](texts/b00350-aristotle-prior-analytics/README.md) (el, en)
 - [Autolycus, On the Moving Sphere](texts/b00310-autolycus-moving-sphere/README.md) (el)
 - [Euclid, Elements](texts/b00300-euclid-elements/README.md) (el, en)
