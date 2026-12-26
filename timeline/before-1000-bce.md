@@ -1,5 +1,13 @@
 # Before 1000 BCE
 
+## c. 42000 BCE — Lebombo bone
+
+- Region: Africa
+- Date range: c. 44,000–42,000 years ago
+- Dating basis: radiocarbon dating of the layer at Border Cave in which it was found
+- Summary: A baboon fibula with 29 notches cut into it, found at Border Cave in the Lebombo Mountains. What was counted, if anything, is not known.
+- Primary source: exception — no written literature exists; the artifact itself, the notched bone from Border Cave.
+
 ## c. 20000 BCE — Ishango bone
 
 - Region: Africa
@@ -15,6 +23,14 @@
 - Dating basis: estimated date of the manuscript
 - Summary: Contains 25 problems, including one computing the volume of a frustum of a pyramid.
 - Primary source: the Moscow Mathematical Papyrus itself (Papyrus Moscow 4676, Pushkin State Museum of Fine Arts).
+
+## c. 1800 BCE — Berlin Papyrus 6619
+
+- Region: Egypt
+- Date range: c. 1800 BCE
+- Dating basis: estimated date of the manuscript
+- Summary: Contains a problem equivalent to solving x^2 + y^2 = 100 with x = (3/4)y, giving x = 6 and y = 8.
+- Primary source: the Berlin Papyrus 6619 itself (Egyptian Museum, Berlin).
 
 ## c. 1800 BCE — Plimpton 322
 
