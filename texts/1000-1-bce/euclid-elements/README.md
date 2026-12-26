@@ -12,3 +12,6 @@ Greek text (Heiberg's critical edition) and English translation (Heath, 1908), b
 - Book VIII: [Greek](book-08-greek.md) / [English](book-08-english.md)
 - Book IX: [Greek](book-09-greek.md) / [English](book-09-english.md)
 - Book X: [Greek](book-10-greek.md) / [English](book-10-english.md)
+- Book XI: [Greek](book-11-greek.md) / [English](book-11-english.md)
+- Book XII: [Greek](book-12-greek.md) / [English](book-12-english.md)
+- Book XIII: [Greek](book-13-greek.md) / [English](book-13-english.md)
