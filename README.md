@@ -79,7 +79,7 @@ Primary texts currently stored, in chronological order:
 - [Grassmann, Die lineale Ausdehnungslehre](texts/01844-grassmann-ausdehnungslehre/README.md) (de)
 - [Boole, Laws of Thought](texts/01854-boole-laws-of-thought/README.md) (en)
 - [Riemann, Über die Anzahl der Primzahlen unter einer gegebenen Größe](texts/01859-riemann-primes/README.md) (de)
-- [Dedekind, Stetigkeit und irrationale Zahlen](texts/01872-dedekind-cuts/README.md) (de)
+- [Dedekind, Stetigkeit und irrationale Zahlen](texts/01872-dedekind-cuts/README.md) (de, en)
 - [Klein, Vergleichende Betrachtungen über neuere geometrische Forschungen](texts/01872-klein-erlangen/README.md) (de)
 - [Frege, Begriffsschrift](texts/01879-frege-begriffsschrift/README.md) (de)
 - [Peano, Arithmetices principia, nova methodo exposita](texts/01889-peano-arithmetices/README.md) (la)
