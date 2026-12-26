@@ -38,6 +38,7 @@ Primary texts currently stored, in chronological order:
 - [Wang Xiaotong, Jigu Suanjing](texts/00626-jigu-suanjing/README.md) (zh)
 - [Brahmagupta, Brahma-sphuta-siddhanta](texts/00628-brahma-sphuta-siddhanta/README.md) (sa)
 - [al-Khwarizmi, Algebra](texts/00830-al-khwarizmi-algebra/README.md) (ar)
+- [Ibn al-Haytham, Book of Optics](texts/01020-ibn-al-haytham-optics/README.md) (ar)
 - [Shen Kuo, Mengxi Bitan](texts/01088-mengxi-bitan/README.md) (zh)
 - [Qin Jiushao, Shushu Jiuzhang (Mathematical Treatise in Nine Sections)](texts/01247-shushu-jiuzhang/README.md) (zh)
 - [Li Ye, Ceyuan Haijing](texts/01248-ceyuan-haijing/README.md) (zh)
