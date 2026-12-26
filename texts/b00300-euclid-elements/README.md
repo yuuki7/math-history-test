@@ -15,3 +15,5 @@ Greek text (Heiberg's critical edition) in `el/` and English translation (Heath,
 - Book XI: [Greek](el/book-11.md) / [English](en/book-11.md)
 - Book XII: [Greek](el/book-12.md) / [English](en/book-12.md)
 - Book XIII: [Greek](el/book-13.md) / [English](en/book-13.md)
+
+Other works, Greek only so far: [Data](el/data.md), [Optics](el/optics.md), [Catoptrics](el/catoptrics.md), [Phaenomena](el/phaenomena.md), [Sectio canonis](el/sectio-canonis.md).
