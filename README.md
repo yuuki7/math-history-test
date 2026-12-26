@@ -62,6 +62,7 @@ Primary texts currently stored, in chronological order:
 - [Fourier, Théorie analytique de la chaleur](texts/01822-fourier-heat/README.md) (fr)
 - [Green, An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism](texts/01828-green-essay/README.md) (en)
 - [Jacobi, Fundamenta nova theoriae functionum ellipticarum](texts/01829-jacobi-fundamenta-nova/README.md) (la)
+- [Galois, Œuvres mathématiques](texts/01832-galois-oeuvres/README.md) (fr)
 - [Lobachevsky, Geometrische Untersuchungen zur Theorie der Parallellinien](texts/01840-lobachevsky-parallels/README.md) (de)
 - [Grassmann, Die lineale Ausdehnungslehre](texts/01844-grassmann-ausdehnungslehre/README.md) (de)
 - [Boole, Laws of Thought](texts/01854-boole-laws-of-thought/README.md) (en)
