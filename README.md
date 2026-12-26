@@ -69,7 +69,7 @@ Primary texts currently stored, in chronological order:
 - [Monge, Géométrie descriptive](texts/01799-monge-geometrie-descriptive/README.md) (fr)
 - [Gauss, Disquisitiones Arithmeticae](texts/01801-gauss-disquisitiones/README.md) (la)
 - [Cauchy, Cours d'analyse](texts/01821-cauchy-cours-analyse/README.md) (fr)
-- [Fourier, Théorie analytique de la chaleur](texts/01822-fourier-heat/README.md) (fr)
+- [Fourier, Théorie analytique de la chaleur](texts/01822-fourier-heat/README.md) (en, fr)
 - [Green, An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism](texts/01828-green-essay/README.md) (en)
 - [Jacobi, Fundamenta nova theoriae functionum ellipticarum](texts/01829-jacobi-fundamenta-nova/README.md) (la)
 - [Abel, Œuvres complètes](texts/01829-abel-oeuvres/README.md) (fr)
