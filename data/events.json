@@ -74,6 +74,18 @@
       "year_label": "紀元前250年頃"
     },
     {
+      "id": "nine-chapters",
+      "year": 100,
+      "year_label": "100年頃",
+      "title": "『九章算術』",
+      "region": "中国",
+      "summary": "方程式の解法（消去法に相当）、負の数の扱い、正負術などを含む中国数学の古典。成立年代には幅がある。",
+      "source": {
+        "name": "MacTutor, Nine Chapters on the Mathematical Art",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/"
+      }
+    },
+    {
       "id": "diophantus",
       "region": "ギリシャ",
       "source": {
@@ -120,6 +132,18 @@
       "title": "フワーリズミー『代数学の書』",
       "year": 830,
       "year_label": "830年頃"
+    },
+    {
+      "id": "omar-khayyam",
+      "year": 1070,
+      "year_label": "1070年頃",
+      "title": "オマル・ハイヤームの三次方程式",
+      "region": "イスラーム世界",
+      "summary": "三次方程式を円錐曲線の交点として幾何学的に解く分類を行った。",
+      "source": {
+        "name": "MacTutor, Omar Khayyam",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/"
+      }
     },
     {
       "id": "fibonacci-liber-abaci",
@@ -170,6 +194,18 @@
       "year_label": "1637年頃"
     },
     {
+      "id": "seki-takakazu",
+      "year": 1683,
+      "year_label": "1683年",
+      "title": "関孝和の行列式と円理",
+      "region": "日本",
+      "summary": "和算の大家。行列式の概念、円周率の近似、ベルヌーイ数に相当する結果で知られる。",
+      "source": {
+        "name": "MacTutor, Takakazu Seki",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Seki/"
+      }
+    },
+    {
       "id": "newton-principia",
       "region": "イングランド",
       "source": {
@@ -180,6 +216,18 @@
       "title": "ニュートン『プリンキピア』",
       "year": 1687,
       "year_label": "1687年"
+    },
+    {
+      "id": "bernoulli-ars-conjectandi",
+      "year": 1713,
+      "year_label": "1713年",
+      "title": "ヤコブ・ベルヌーイ『推測術』",
+      "region": "スイス",
+      "summary": "大数の弱法則の証明を含む確率論の古典。死後出版。",
+      "source": {
+        "name": "MacTutor, Jacob Bernoulli",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Jacob/"
+      }
     },
     {
       "id": "euler-introductio",
@@ -206,6 +254,30 @@
       "year_label": "1801年"
     },
     {
+      "id": "fourier-heat",
+      "year": 1822,
+      "year_label": "1822年",
+      "title": "フーリエ『熱の解析的理論』",
+      "region": "フランス",
+      "summary": "任意の関数を三角級数で表すという主張と熱伝導方程式の解法。フーリエ解析の出発点。",
+      "source": {
+        "name": "MacTutor, Jean Baptiste Joseph Fourier",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/"
+      }
+    },
+    {
+      "id": "lobachevsky-geometry",
+      "year": 1829,
+      "year_label": "1829年",
+      "title": "ロバチェフスキーの非ユークリッド幾何学",
+      "region": "ロシア",
+      "summary": "平行線公準を否定した幾何学を公刊。ボヤイも独立に1832年に発表した。",
+      "source": {
+        "name": "MacTutor, Nikolai Ivanovich Lobachevsky",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lobachevsky/"
+      }
+    },
+    {
       "id": "galois",
       "region": "フランス",
       "source": {
@@ -216,6 +288,18 @@
       "title": "ガロアの群論",
       "year": 1832,
       "year_label": "1832年"
+    },
+    {
+      "id": "boolean-algebra",
+      "year": 1854,
+      "year_label": "1854年",
+      "title": "ブール『思考の法則の探究』",
+      "region": "イングランド",
+      "summary": "論理を代数として扱うブール代数の提示。後の計算機回路設計の基礎。",
+      "source": {
+        "name": "MacTutor, George Boole",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Boole/"
+      }
     },
     {
       "id": "riemann-hypothesis",
@@ -254,6 +338,42 @@
       "year_label": "1900年"
     },
     {
+      "id": "ramanujan",
+      "year": 1913,
+      "year_label": "1913年",
+      "title": "ラマヌジャンの手紙",
+      "region": "インド",
+      "summary": "ハーディへ送った手紙が契機となりケンブリッジへ渡った。分割数・保型形式などで多数の公式を残した。",
+      "source": {
+        "name": "MacTutor, Srinivasa Ramanujan",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/"
+      }
+    },
+    {
+      "id": "noether-theorem",
+      "year": 1918,
+      "year_label": "1918年",
+      "title": "ネーターの定理",
+      "region": "ドイツ",
+      "summary": "物理法則の対称性と保存則の対応を証明。抽象代数学でも中心的な業績を残した。",
+      "source": {
+        "name": "MacTutor, Emmy Noether",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
+      }
+    },
+    {
+      "id": "von-neumann-game-theory",
+      "year": 1928,
+      "year_label": "1928年",
+      "title": "フォン・ノイマンのミニマックス定理",
+      "region": "ハンガリー",
+      "summary": "二人零和ゲームのミニマックス定理を証明し、ゲーム理論を数学として定式化した。",
+      "source": {
+        "name": "MacTutor, John von Neumann",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Von_Neumann/"
+      }
+    },
+    {
       "id": "godel-incompleteness",
       "region": "オーストリア",
       "source": {
@@ -278,6 +398,30 @@
       "year_label": "1936年"
     },
     {
+      "id": "shannon-information",
+      "year": 1948,
+      "year_label": "1948年",
+      "title": "シャノン「通信の数学的理論」",
+      "region": "アメリカ",
+      "summary": "エントロピーと通信路容量を定義し、情報理論を創設した。",
+      "source": {
+        "name": "MacTutor, Claude Elwood Shannon",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Shannon/"
+      }
+    },
+    {
+      "id": "four-color-theorem",
+      "year": 1976,
+      "year_label": "1976年",
+      "title": "四色定理の計算機支援証明",
+      "region": "アメリカ",
+      "summary": "アッペルとハーケンが計算機による場合分けを含む証明を発表した。",
+      "source": {
+        "name": "MacTutor, Kenneth Appel",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Appel/"
+      }
+    },
+    {
       "id": "wiles-fermat",
       "region": "イングランド",
       "source": {
@@ -288,6 +432,18 @@
       "title": "ワイルズによるフェルマーの最終定理の証明",
       "year": 1995,
       "year_label": "1995年"
+    },
+    {
+      "id": "perelman-poincare",
+      "year": 2003,
+      "year_label": "2003年",
+      "title": "ペレルマンのポアンカレ予想解決",
+      "region": "ロシア",
+      "summary": "リッチフローによる幾何化予想の証明をプレプリントで公表。検証を経て認められた。",
+      "source": {
+        "name": "MacTutor, Grigori Perelman",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Perelman/"
+      }
     }
   ],
   "title": "数学史年表"
