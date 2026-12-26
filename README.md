@@ -44,6 +44,7 @@ Primary texts currently stored, in chronological order:
 - [Qin Jiushao, Shushu Jiuzhang (Mathematical Treatise in Nine Sections)](texts/01247-shushu-jiuzhang/README.md) (zh)
 - [Li Ye, Ceyuan Haijing](texts/01248-ceyuan-haijing/README.md) (zh)
 - [Zhu Shijie, Siyuan Yujian](texts/01303-siyuan-yujian/README.md) (zh)
+- [al-Kashi, Key to Arithmetic](texts/01427-al-kashi-key-to-arithmetic/README.md) (ar)
 - [Descartes, La Géométrie](texts/01637-descartes-geometrie/README.md) (fr)
 - [Galileo, Discorsi](texts/01638-galileo-discorsi/README.md) (it)
 - [Pascal, Traité du triangle arithmétique](texts/01654-pascal-triangle/README.md) (fr)
