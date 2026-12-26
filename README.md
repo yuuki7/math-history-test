@@ -37,6 +37,7 @@ Primary texts currently stored, in chronological order:
 - [Sunzi Suanjing](texts/00400-sunzi-suanjing/README.md) (zh)
 - [Zhang Qiujian Suanjing](texts/00480-zhang-qiujian-suanjing/README.md) (zh)
 - [Aryabhata, Aryabhatiya](texts/00499-aryabhatiya/README.md) (sa)
+- [Boethius, De institutione arithmetica](texts/00510-boethius-arithmetica/README.md) (la)
 - [Wang Xiaotong, Jigu Suanjing](texts/00626-jigu-suanjing/README.md) (zh)
 - [Brahmagupta, Brahma-sphuta-siddhanta](texts/00628-brahma-sphuta-siddhanta/README.md) (sa)
 - [al-Khwarizmi, Algebra](texts/00830-al-khwarizmi-algebra/README.md) (ar)
