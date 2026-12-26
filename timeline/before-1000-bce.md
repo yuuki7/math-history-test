@@ -16,6 +16,14 @@
 - Summary: A bone tool found at Ishango, in present-day DR Congo. Rows of notches are cut into its surface. Several interpretations of the notches have been proposed.
 - Primary source: exception — no written literature exists; the artifact itself, the notched bone from Ishango.
 
+## c. 3400 BCE — Uruk tablets, numeral signs
+
+- Region: Mesopotamia
+- Date range: c. 3400 BCE
+- Dating basis: archaeological dating of the tablets from Uruk
+- Summary: Clay tablets from Uruk bearing numeral signs in the earliest cuneiform writing, used in accounting records.
+- Primary source: exception — the tablets themselves; there is no separate mathematical treatise.
+
 ## c. 1850 BCE — Moscow Mathematical Papyrus
 
 - Region: Egypt
