@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync, statSync } from "node:fs";
 
 const eras = [
   ["timeline/before-1000-bce.md", -Infinity, -1001],
@@ -88,5 +88,15 @@ test("timeline and README are in English (no CJK characters)", () => {
   assert.ok(!cjk.test(readFileSync("README.md", "utf8")), "README.md");
   for (const [file] of eras) {
     assert.ok(!cjk.test(readFileSync(file, "utf8")), file);
+  }
+});
+
+test("primary text directories use four-digit year prefixes and language subdirectories", () => {
+  for (const name of readdirSync("texts")) {
+    assert.match(name, /^(b\d{4,}|\d{4})-[a-z0-9-]+$/, name);
+    assert.ok(existsSync(`texts/${name}/README.md`), `${name}/README.md`);
+    const langs = readdirSync(`texts/${name}`).filter((x) => statSync(`texts/${name}/${x}`).isDirectory());
+    assert.ok(langs.length > 0, `${name}: no language directory`);
+    for (const lang of langs) assert.match(lang, /^[a-z]{2,3}$/, `${name}/${lang}`);
   }
 });

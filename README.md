@@ -15,4 +15,6 @@ The timeline is split by era so that no single file grows without bound:
 - [1701–1800](timeline/1701-1800.md)
 - [1801–1900](timeline/1801-1900.md)
 
+Primary texts are stored under `texts/`, one directory per work, named with a four-digit year prefix (`b0300-` for 300 BCE, `0820-` for 820 CE; older exceptions keep more digits), with a subdirectory per language (`el/`, `en/`, `zh/`, and so on) inside. The original-language text is included where obtainable, together with an English translation where a public-domain or free-license one exists; each file states its edition, translator, source and license.
+
 Verification: `npm test` checks the Markdown format (chronological order, a primary source on every entry, scope up to 1900, no evaluative wording).
