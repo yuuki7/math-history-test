@@ -29,6 +29,7 @@ Primary texts currently stored, in chronological order:
 - [Plimpton 322](texts/b01800-plimpton-322/README.md) (akk, en)
 - [YBC 7289](texts/b01700-ybc-7289/README.md) (akk, en)
 - [Baudhayana Sulbasutra](texts/b00800-baudhayana-sulbasutra/README.md) (sa)
+- [Diophantus, Arithmetica](texts/00250-diophantus-arithmetica/README.md) (en)
 - [Mozi, Canon and Explanations](texts/b00400-mozi-canon/README.md) (zh)
 - [Plato, Meno, Theaetetus, Timaeus](texts/b00380-plato-dialogues/README.md) (el, en)
 - [Aristotle, Prior Analytics](texts/b00350-aristotle-prior-analytics/README.md) (el, en)
