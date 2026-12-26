@@ -40,7 +40,7 @@ Primary texts currently stored, in chronological order:
 - [Boethius, De institutione arithmetica](texts/00510-boethius-arithmetica/README.md) (la)
 - [Wang Xiaotong, Jigu Suanjing](texts/00626-jigu-suanjing/README.md) (zh)
 - [Brahmagupta, Brahma-sphuta-siddhanta](texts/00628-brahma-sphuta-siddhanta/README.md) (sa)
-- [al-Khwarizmi, Algebra](texts/00830-al-khwarizmi-algebra/README.md) (ar)
+- [al-Khwarizmi, Algebra](texts/00830-al-khwarizmi-algebra/README.md) (ar, en)
 - [Ibn al-Haytham, Book of Optics](texts/01020-ibn-al-haytham-optics/README.md) (ar)
 - [Shen Kuo, Mengxi Bitan](texts/01088-mengxi-bitan/README.md) (zh)
 - [Bhaskara II, Lilavati](texts/01150-bhaskara-lilavati/README.md) (sa)
