@@ -28,6 +28,7 @@ Primary texts currently stored, in chronological order:
 - [Archimedes, works](texts/b00250-archimedes-works/README.md) (el)
 - [Apollonius, Conics](texts/b00200-apollonius-conics/README.md) (el)
 - [Pingala, Chandahshastra](texts/b00200-pingala-chandahshastra/README.md) (sa)
+- [Nicomachus, Introductio arithmeticae](texts/00100-nicomachus-introductio/README.md) (el)
 - [Nine Chapters on the Mathematical Art](texts/00100-nine-chapters/README.md) (zh)
 - [Zhoubi Suanjing](texts/00100-zhoubi-suanjing/README.md) (zh)
 - [Sunzi Suanjing](texts/00400-sunzi-suanjing/README.md) (zh)
