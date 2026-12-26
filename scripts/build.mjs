@@ -31,7 +31,7 @@ th, td { border: 1px solid #999; padding: 0.4rem 0.6rem; text-align: left; verti
 <body>
 <h1>${esc(data.title)}</h1>
 <p>${esc(data.description)}</p>
-<p>${data.events.length} entries. The data itself is in <a href="events.json">events.json</a>。</p>
+<p>${data.events.length} entries. The data itself is in <a href="events.json">events.json</a>.</p>
 <p><label>Filter by region: <select id="region"><option value="">All</option></select></label></p>
 <table>
 <thead><tr><th>Date</th><th>Event</th><th>Region</th><th>Summary</th><th>Source</th></tr></thead>
