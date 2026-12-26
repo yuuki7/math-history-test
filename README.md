@@ -82,6 +82,7 @@ Primary texts currently stored, in chronological order:
 - [Riemann, Über die Anzahl der Primzahlen unter einer gegebenen Größe](texts/01859-riemann-primes/README.md) (de)
 - [Dedekind, Stetigkeit und irrationale Zahlen](texts/01872-dedekind-cuts/README.md) (de, en)
 - [Klein, Vergleichende Betrachtungen über neuere geometrische Forschungen](texts/01872-klein-erlangen/README.md) (de)
+- [Cantor, Über eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen](texts/01874-cantor-algebraic-numbers/README.md) (de)
 - [Frege, Begriffsschrift](texts/01879-frege-begriffsschrift/README.md) (de)
 - [Peano, Arithmetices principia, nova methodo exposita](texts/01889-peano-arithmetices/README.md) (la)
 - [Poincaré, Analysis situs](texts/01895-poincare-analysis-situs/README.md) (fr)
