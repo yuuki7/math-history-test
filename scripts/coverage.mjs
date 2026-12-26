@@ -46,7 +46,10 @@ const people = [
   "Fermat", "Mersenne", "Desargues", "Pascal", "Huygens", "Barrow", "Gregory",
   "Taylor", "Maclaurin", "d'Alembert", "Clairaut", "Bézout", "Condorcet",
   "Laplace", "Monge", "Carnot", "Poncelet", "Chasles", "Plücker", "Steiner",
-  "von Staudt", "Riemann", "Beltrami", "Christoffel", "Ricci", "Levi-Civita",
+  "von Staudt", "Riemann", "Beltrami", "Christoffel", "Ricci", "Levi-Civita", "Sophus Lie", "Frobenius", "Hurwitz", "Schwarz", "Fuchs",
+  "Picard", "Borel", "Hensel", "Stickelberger", "Burnside", "Maschke",
+  "Wedderburn", "Dickson", "Moore", "Veblen", "Young", "Hilbert", "Zermelo",
+  "Russell", "Whitehead", "Brouwer", "Lebesgue", "Baire", "Fréchet",
 ];
 
 const timeline = readdirSync("timeline")
