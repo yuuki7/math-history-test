@@ -32,6 +32,7 @@ Primary texts currently stored, in chronological order:
 - [Nicomachus, Introductio arithmeticae](texts/00100-nicomachus-introductio/README.md) (el)
 - [Nine Chapters on the Mathematical Art](texts/00100-nine-chapters/README.md) (zh)
 - [Zhoubi Suanjing](texts/00100-zhoubi-suanjing/README.md) (zh)
+- [Ptolemy, Syntaxis Mathematica (Almagest)](texts/00150-ptolemy-almagest/README.md) (el)
 - [Sunzi Suanjing](texts/00400-sunzi-suanjing/README.md) (zh)
 - [Zhang Qiujian Suanjing](texts/00480-zhang-qiujian-suanjing/README.md) (zh)
 - [Aryabhata, Aryabhatiya](texts/00499-aryabhatiya/README.md) (sa)
