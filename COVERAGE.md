@@ -8,7 +8,7 @@ the script as coverage extends. Do not remove names to make it pass.
 |---|---|---|
 | Pythagoras | 5 | 0 |
 | Philolaus | 2 | 0 |
-| Hippocrates of Chios | 2 | 1 |
+| Hippocrates of Chios | 3 | 1 |
 | Plato | 6 | 1 |
 | Eudoxus | 6 | 1 |
 | Aristotle | 4 | 1 |
@@ -74,7 +74,7 @@ the script as coverage extends. Do not remove names to make it pass.
 | Napier | 3 | 1 |
 | Kepler | 3 | 1 |
 | Descartes | 6 | 1 |
-| Fermat | 12 | 1 |
+| Fermat | 18 | 3 |
 | Galileo | 2 | 1 |
 | Pascal | 5 | 1 |
 | Wallis | 2 | 1 |
@@ -87,11 +87,11 @@ the script as coverage extends. Do not remove names to make it pass.
 | Euler | 56 | 12 |
 | Goldbach | 7 | 1 |
 | Lambert | 4 | 1 |
-| Lagrange | 6 | 1 |
-| Legendre | 3 | 1 |
+| Lagrange | 7 | 1 |
+| Legendre | 8 | 1 |
 | Ruffini | 5 | 1 |
 | Monge | 3 | 1 |
-| Gauss | 3 | 1 |
+| Gauss | 5 | 1 |
 | Cauchy | 4 | 1 |
 | Fourier | 4 | 1 |
 | Abel | 8 | 1 |
@@ -106,11 +106,23 @@ the script as coverage extends. Do not remove names to make it pass.
 | Grassmann | 2 | 1 |
 | Boole | 4 | 1 |
 | Cayley | 4 | 1 |
-| Riemann | 6 | 1 |
-| Dedekind | 4 | 1 |
+| Riemann | 7 | 1 |
+| Dedekind | 5 | 1 |
 | Klein | 4 | 1 |
 | Cantor | 3 | 1 |
 | Frege | 2 | 1 |
 | Peano | 2 | 1 |
 | Poincaré | 4 | 1 |
 | Hilbert | 2 | 1 |
+| Sophie Germain | 5 | 1 |
+| Wantzel | 2 | 1 |
+| Kummer | 4 | 1 |
+| Chebyshev | 5 | 1 |
+| Hermite | 5 | 1 |
+| Lindemann | 6 | 1 |
+| Mersenne | 2 | 0 |
+| Harriot | 1 | 0 |
+| Oughtred | 1 | 0 |
+| Stirling | 1 | 0 |
+| Laplace | 1 | 0 |
+| Bernoulli | 11 | 1 |

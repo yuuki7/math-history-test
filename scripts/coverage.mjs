@@ -29,7 +29,9 @@ const people = [
   "Fourier", "Abel", "Green", "Lobachevsky", "Bolyai", "Jacobi", "Galois",
   "Dirichlet", "Binet", "Hamilton", "Grassmann", "Boole", "Cayley",
   "Riemann", "Dedekind", "Klein", "Cantor", "Frege", "Peano", "Poincaré",
-  "Hilbert",
+  "Hilbert", "Sophie Germain", "Wantzel", "Kummer", "Chebyshev",
+  "Hermite", "Lindemann", "Mersenne", "Harriot", "Oughtred", "Stirling",
+  "Laplace", "Bernoulli",
 ];
 
 const timeline = readdirSync("timeline")
