@@ -16,6 +16,20 @@
       "dating_basis": "遺跡の年代測定に基づく推定"
     },
     {
+      "id": "moscow-papyrus",
+      "year": -1850,
+      "year_label": "紀元前1850年頃",
+      "date_range": "紀元前1850年頃",
+      "dating_basis": "写本の年代推定",
+      "title": "モスクワ数学パピルス",
+      "region": "エジプト",
+      "summary": "25題の問題を含む。角錐台の体積を求める問題が含まれる。",
+      "source": {
+        "name": "MacTutor, Egyptian mathematics",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_mathematics/"
+      }
+    },
+    {
       "id": "plimpton-322",
       "region": "バビロニア",
       "source": {
@@ -28,6 +42,20 @@
       "year_label": "紀元前1800年頃",
       "date_range": "紀元前1822–1762年頃",
       "dating_basis": "書体・形式に基づく成立年代の推定"
+    },
+    {
+      "id": "ybc-7289",
+      "year": -1700,
+      "year_label": "紀元前1700年頃",
+      "date_range": "紀元前1800–1600年頃",
+      "dating_basis": "古バビロニア期とされる年代推定",
+      "title": "YBC 7289",
+      "region": "バビロニア",
+      "summary": "正方形と対角線を描いた粘土板。√2の近似値に相当する60進数が記されている。",
+      "source": {
+        "name": "MacTutor, Babylonian mathematics",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_mathematics/"
+      }
     },
     {
       "id": "rhind-papyrus",
@@ -86,6 +114,20 @@
       "dating_basis": "伝承に基づく推定"
     },
     {
+      "id": "hipparchus",
+      "year": -140,
+      "year_label": "紀元前140年頃",
+      "date_range": "紀元前190–120年頃（生涯）",
+      "dating_basis": "生涯年代の推定",
+      "title": "ヒッパルコスの弦表",
+      "region": "ギリシャ",
+      "summary": "天文学の計算のために弦の長さの表を作成したと伝えられる。原典は現存しない。",
+      "source": {
+        "name": "MacTutor, Hipparchus of Rhodes",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hipparchus/"
+      }
+    },
+    {
       "id": "nine-chapters",
       "year": 100,
       "year_label": "100年頃",
@@ -100,6 +142,20 @@
       "dating_basis": "成立年代の推定。現存テキストは3世紀の注釈付き"
     },
     {
+      "id": "ptolemy-almagest",
+      "year": 150,
+      "year_label": "150年頃",
+      "date_range": "2世紀",
+      "dating_basis": "成立年代の推定",
+      "title": "プトレマイオス『アルマゲスト』",
+      "region": "ギリシャ",
+      "summary": "天文学の体系書。弦表と三角法の定理を含む。",
+      "source": {
+        "name": "MacTutor, Claudius Ptolemy",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/"
+      }
+    },
+    {
       "id": "diophantus",
       "region": "ギリシャ",
       "source": {
@@ -112,6 +168,34 @@
       "year_label": "250年頃",
       "date_range": "3世紀頃",
       "dating_basis": "生涯年代の推定"
+    },
+    {
+      "id": "liu-hui",
+      "year": 263,
+      "year_label": "263年",
+      "date_range": "263年",
+      "dating_basis": "『九章算術』注の年として伝えられる",
+      "title": "劉徽の『九章算術』注",
+      "region": "中国",
+      "summary": "円周率の近似計算（割円術）と、球の体積に関する考察を含む注釈。",
+      "source": {
+        "name": "MacTutor, Liu Hui",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/"
+      }
+    },
+    {
+      "id": "zu-chongzhi",
+      "year": 470,
+      "year_label": "470年頃",
+      "date_range": "429–500年（生涯）",
+      "dating_basis": "生涯年代",
+      "title": "祖沖之の円周率",
+      "region": "中国",
+      "summary": "円周率について 3.1415926 < π < 3.1415927 の評価と、近似分数 355/113 が伝えられている。原典『綴術』は現存しない。",
+      "source": {
+        "name": "MacTutor, Zu Chongzhi",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/"
+      }
     },
     {
       "id": "aryabhata",
@@ -170,6 +254,20 @@
       "dating_basis": "成立年代の推定"
     },
     {
+      "id": "bhaskara-ii",
+      "year": 1150,
+      "year_label": "1150年",
+      "date_range": "1150年",
+      "dating_basis": "『シッダーンタ・シローマニ』の成立年",
+      "title": "バースカラ2世『リーラーヴァティー』",
+      "region": "インド",
+      "summary": "算術と代数を扱う書。ペル方程式の解法（チャクラヴァーラ法）を含む。",
+      "source": {
+        "name": "MacTutor, Bhaskara II",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/"
+      }
+    },
+    {
       "id": "fibonacci-liber-abaci",
       "region": "イタリア",
       "source": {
@@ -182,6 +280,34 @@
       "year_label": "1202年",
       "date_range": "1202年",
       "dating_basis": "初版の年。現存は1228年の改訂版写本"
+    },
+    {
+      "id": "qin-jiushao",
+      "year": 1247,
+      "year_label": "1247年",
+      "date_range": "1247年",
+      "dating_basis": "『数書九章』の成立年",
+      "title": "秦九韶『数書九章』",
+      "region": "中国",
+      "summary": "連立合同式の解法（大衍総数術）と高次方程式の数値解法を含む。",
+      "source": {
+        "name": "MacTutor, Qin Jiushao",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Qin_Jiushao/"
+      }
+    },
+    {
+      "id": "madhava",
+      "year": 1400,
+      "year_label": "1400年頃",
+      "date_range": "1350–1425年頃（生涯）",
+      "dating_basis": "生涯年代の推定",
+      "title": "マーダヴァの級数",
+      "region": "インド",
+      "summary": "円周率と三角関数の無限級数展開が、ケーララ学派の後世の文献に伝えられている。",
+      "source": {
+        "name": "MacTutor, Madhava of Sangamagramma",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+      }
     },
     {
       "id": "cardano-ars-magna",
