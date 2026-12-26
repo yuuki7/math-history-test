@@ -17,7 +17,7 @@ const people = [
   "al-Biruni", "Omar Khayyam", "Shen Kuo", "Qin Jiushao", "Li Ye",
   "Nasir al-Din al-Tusi", "Yang Hui", "Guo Shoujing", "Zhu Shijie",
   "Madhava", "al-Kashi", "Ulugh Beg", "Cheng Dawei", "Yoshida Mitsuyoshi",
-  "Seki Takakazu", "Takebe Katahiro", "Hong Jeong-ha", "Ajima Naonobu",
+  "Seki Takakazu", "Takebe Katahiro", "Hong Jeongha", "Ajima Naonobu",
   // Europe to 1700
   "Boethius", "Fibonacci", "Jordanus de Nemore", "Levi ben Gerson",
   "Regiomontanus", "Chuquet", "Pacioli", "Cardano", "Bombelli", "Stevin",
@@ -49,7 +49,11 @@ const people = [
   "von Staudt", "Riemann", "Beltrami", "Christoffel", "Ricci", "Levi-Civita", "Sophus Lie", "Frobenius", "Hurwitz", "Schwarz", "Fuchs",
   "Picard", "Borel", "Hensel", "Stickelberger", "Burnside", "Maschke",
   "Wedderburn", "Dickson", "Moore", "Veblen", "Young", "Hilbert", "Zermelo",
-  "Russell", "Whitehead", "Brouwer", "Lebesgue", "Baire", "Fréchet",
+  "Russell", "Whitehead", "Brouwer", "Lebesgue", "Baire", "Fréchet", "Seki Takakazu", "Takebe Katahiro", "Ajima Naonobu", "Wada Nei",
+  "Hong Jeongha", "Choi Seok-jeong", "Luong The Vinh", "Yoshida Mitsuyoshi",
+  "Cheng Dawei", "Zhu Shijie", "Yang Hui", "Qin Jiushao", "Li Ye", "Guo Shoujing",
+  "Shen Kuo", "Jia Xian", "Liu Yi", "Wang Xiaotong", "Zhang Qiujian", "Sunzi",
+  "Liu Hui", "Zu Chongzhi", "Zu Gengzhi", "He Chengtian", "Qian Lezhi",
 ];
 
 const timeline = readdirSync("timeline")

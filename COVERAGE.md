@@ -58,7 +58,7 @@ the script as coverage extends. Do not remove names to make it pass.
 | Yoshida Mitsuyoshi | 2 | 1 |
 | Seki Takakazu | 2 | 1 |
 | Takebe Katahiro | 2 | 1 |
-| Hong Jeong-ha | 2 | 1 |
+| Hong Jeongha | 2 | 1 |
 | Ajima Naonobu | 3 | 1 |
 | Boethius | 3 | 1 |
 | Fibonacci | 7 | 2 |
@@ -243,3 +243,28 @@ the script as coverage extends. Do not remove names to make it pass.
 | Lebesgue | 1 | 0 |
 | Baire | 1 | 0 |
 | Fréchet | 1 | 0 |
+| Seki Takakazu | 2 | 1 |
+| Takebe Katahiro | 2 | 1 |
+| Ajima Naonobu | 3 | 1 |
+| Wada Nei | 1 | 0 |
+| Hong Jeongha | 2 | 1 |
+| Choi Seok-jeong | 1 | 0 |
+| Luong The Vinh | 2 | 0 |
+| Yoshida Mitsuyoshi | 2 | 1 |
+| Cheng Dawei | 2 | 1 |
+| Zhu Shijie | 2 | 1 |
+| Yang Hui | 2 | 1 |
+| Qin Jiushao | 3 | 1 |
+| Li Ye | 2 | 1 |
+| Guo Shoujing | 2 | 1 |
+| Shen Kuo | 2 | 1 |
+| Jia Xian | 1 | 0 |
+| Liu Yi | 1 | 0 |
+| Wang Xiaotong | 2 | 1 |
+| Zhang Qiujian | 2 | 1 |
+| Sunzi | 2 | 1 |
+| Liu Hui | 5 | 1 |
+| Zu Chongzhi | 3 | 1 |
+| Zu Gengzhi | 1 | 0 |
+| He Chengtian | 1 | 0 |
+| Qian Lezhi | 1 | 0 |
