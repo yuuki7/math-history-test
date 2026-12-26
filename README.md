@@ -44,6 +44,7 @@ Primary texts currently stored, in chronological order:
 - [Ibn al-Haytham, Book of Optics](texts/01020-ibn-al-haytham-optics/README.md) (ar)
 - [Shen Kuo, Mengxi Bitan](texts/01088-mengxi-bitan/README.md) (zh)
 - [Bhaskara II, Lilavati](texts/01150-bhaskara-lilavati/README.md) (sa)
+- [Bhaskara II, Bijaganita](texts/01150-bhaskara-bijaganita/README.md) (sa)
 - [Fibonacci, Liber Abaci](texts/01202-fibonacci-liber-abaci/README.md) (la)
 - [Qin Jiushao, Shushu Jiuzhang (Mathematical Treatise in Nine Sections)](texts/01247-shushu-jiuzhang/README.md) (zh)
 - [Li Ye, Ceyuan Haijing](texts/01248-ceyuan-haijing/README.md) (zh)
