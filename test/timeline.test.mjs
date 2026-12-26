@@ -91,9 +91,9 @@ test("timeline and README are in English (no CJK characters)", () => {
   }
 });
 
-test("primary text directories use four-digit year prefixes and language subdirectories", () => {
+test("primary text directories use five-digit year prefixes and language subdirectories", () => {
   for (const name of readdirSync("texts")) {
-    assert.match(name, /^(b\d{4,}|\d{4})-[a-z0-9-]+$/, name);
+    assert.match(name, /^(b\d{5}|\d{5})-[a-z0-9-]+$/, name);
     assert.ok(existsSync(`texts/${name}/README.md`), `${name}/README.md`);
     const langs = readdirSync(`texts/${name}`).filter((x) => statSync(`texts/${name}/${x}`).isDirectory());
     assert.ok(langs.length > 0, `${name}: no language directory`);
