@@ -72,6 +72,20 @@
       "dating_basis": "写本自体の年代。原典は中王国時代とされる"
     },
     {
+      "id": "baudhayana-sulba",
+      "year": -800,
+      "year_label": "紀元前800年頃",
+      "date_range": "紀元前800年頃",
+      "dating_basis": "成立年代の推定",
+      "title": "バウダーヤナ・シュルバスートラ",
+      "region": "インド",
+      "summary": "祭壇の作図に関する幾何学的手順を含む。直角三角形の辺の関係に相当する記述がある。",
+      "source": {
+        "name": "MacTutor, Indian mathematics",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+      }
+    },
+    {
       "id": "pythagoras",
       "region": "ギリシャ",
       "source": {
@@ -184,6 +198,20 @@
       "dating_basis": "成立年代の推定。現存テキストは3世紀の注釈付き"
     },
     {
+      "id": "zhang-heng",
+      "year": 120,
+      "year_label": "120年頃",
+      "date_range": "78–139年（生涯）",
+      "dating_basis": "生涯年代",
+      "title": "張衡",
+      "region": "中国",
+      "summary": "天文学と数学に関する著作が伝えられる。円周率の近似値を与えたとされる。",
+      "source": {
+        "name": "MacTutor, Zhang Heng",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Zhang_Heng/"
+      }
+    },
+    {
       "id": "ptolemy-almagest",
       "year": 150,
       "year_label": "150年頃",
@@ -252,6 +280,20 @@
       "year_label": "499年",
       "date_range": "499年",
       "dating_basis": "著者自身が記した年代に基づく"
+    },
+    {
+      "id": "maya-calendar",
+      "year": 600,
+      "year_label": "600年頃",
+      "date_range": "古典期（250–900年頃）",
+      "dating_basis": "遺跡・碑文の年代",
+      "title": "マヤの暦と二十進法",
+      "region": "メソアメリカ",
+      "summary": "二十進法の位取りと零の記号を用いる数表記が碑文に残る。",
+      "source": {
+        "name": "MacTutor, Mayan mathematics",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Mayan_mathematics/"
+      }
     },
     {
       "id": "brahmagupta",
@@ -546,6 +588,20 @@
       "year_label": "1748年",
       "date_range": "1748年",
       "dating_basis": "出版年"
+    },
+    {
+      "id": "ajina-naonobu",
+      "year": 1779,
+      "year_label": "1779年頃",
+      "date_range": "1732–1798年（生涯）",
+      "dating_basis": "生涯年代",
+      "title": "安島直円",
+      "region": "日本",
+      "summary": "円理の研究で知られる和算家。積分に相当する計算を行ったとされる。",
+      "source": {
+        "name": "MacTutor, Naonobu Ajima",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ajima/"
+      }
     },
     {
       "id": "lagrange-mecanique",
