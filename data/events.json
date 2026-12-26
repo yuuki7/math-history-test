@@ -1,0 +1,294 @@
+{
+  "description": "古代から現代までの数学史を、出典付きの構造化データとして整理する。各項目は検証可能な出典URLを持つ。",
+  "events": [
+    {
+      "id": "ishango-bone",
+      "region": "アフリカ",
+      "source": {
+        "name": "UNESCO Portal to the Heritage of Astronomy, Ishango bone",
+        "url": "https://web.astronomicalheritage.net/show-entity?identity=4&idsubentity=1"
+      },
+      "summary": "現在のコンゴ民主共和国で発見された骨器に刻み目があり、数の記録の最古級の例とされる。年代と解釈には幅がある。",
+      "title": "イシャンゴの骨",
+      "year": -20000,
+      "year_label": "紀元前20000年頃"
+    },
+    {
+      "id": "plimpton-322",
+      "region": "バビロニア",
+      "source": {
+        "name": "UNSW, Written in stone: world's first trigonometry revealed in ancient Babylonian tablet",
+        "url": "https://www.unsw.edu.au/news/2017/08/written-in-stone--world-s-first-trigonometry-revealed-in-ancient"
+      },
+      "summary": "楔形文字の粘土板にピタゴラス数の組に相当する数表が記されている。用途の解釈は研究者間で分かれる。",
+      "title": "プリンプトン322",
+      "year": -1800,
+      "year_label": "紀元前1800年頃"
+    },
+    {
+      "id": "rhind-papyrus",
+      "region": "エジプト",
+      "source": {
+        "name": "British Museum, Rhind mathematical papyrus",
+        "url": "https://www.britishmuseum.org/collection/object/Y_EA10057"
+      },
+      "summary": "算術・代数・幾何の問題集。円の面積の近似などを含む。",
+      "title": "リンド数学パピルス",
+      "year": -1550,
+      "year_label": "紀元前1550年頃"
+    },
+    {
+      "id": "pythagoras",
+      "region": "ギリシャ",
+      "source": {
+        "name": "MacTutor, Pythagoras of Samos",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/"
+      },
+      "summary": "数の比と音楽・宇宙の調和を結び付ける学派。ピタゴラスの定理の証明の帰属は後世の伝承に依る部分が大きい。",
+      "title": "ピタゴラス派",
+      "year": -530,
+      "year_label": "紀元前530年頃"
+    },
+    {
+      "id": "euclid-elements",
+      "region": "ギリシャ",
+      "source": {
+        "name": "MacTutor, Euclid of Alexandria",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+      },
+      "summary": "定義・公準・公理から命題を演繹する公理的方法の原型。全13巻。",
+      "title": "ユークリッド『原論』",
+      "year": -300,
+      "year_label": "紀元前300年頃"
+    },
+    {
+      "id": "archimedes",
+      "region": "ギリシャ",
+      "source": {
+        "name": "MacTutor, Archimedes of Syracuse",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/"
+      },
+      "summary": "取り尽くし法により円周率の近似、放物線の求積、球と円柱の体積比を得た。",
+      "title": "アルキメデスの求積",
+      "year": -250,
+      "year_label": "紀元前250年頃"
+    },
+    {
+      "id": "diophantus",
+      "region": "ギリシャ",
+      "source": {
+        "name": "MacTutor, Diophantus of Alexandria",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/"
+      },
+      "summary": "不定方程式の有理数解を扱う問題集。後世のフェルマーの最終定理の契機となった。",
+      "title": "ディオファントス『算術』",
+      "year": 250,
+      "year_label": "250年頃"
+    },
+    {
+      "id": "aryabhata",
+      "region": "インド",
+      "source": {
+        "name": "MacTutor, Aryabhata the Elder",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+      },
+      "summary": "天文学と数学の書。円周率の近似、正弦表、一次不定方程式の解法を含む。",
+      "title": "アーリヤバタ『アーリヤバティーヤ』",
+      "year": 499,
+      "year_label": "499年"
+    },
+    {
+      "id": "brahmagupta",
+      "region": "インド",
+      "source": {
+        "name": "MacTutor, Brahmagupta",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
+      },
+      "summary": "零と負の数の演算規則を明示した最古級の文献。",
+      "title": "ブラフマグプタ『ブラーフマ・スプタ・シッダーンタ』",
+      "year": 628,
+      "year_label": "628年"
+    },
+    {
+      "id": "al-khwarizmi",
+      "region": "イスラーム世界",
+      "source": {
+        "name": "MacTutor, Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+      },
+      "summary": "一次・二次方程式の解法を体系化。「代数（algebra）」と「算法（algorithm）」の語源。",
+      "title": "フワーリズミー『代数学の書』",
+      "year": 830,
+      "year_label": "830年頃"
+    },
+    {
+      "id": "fibonacci-liber-abaci",
+      "region": "イタリア",
+      "source": {
+        "name": "MacTutor, Leonardo Pisano Fibonacci",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/"
+      },
+      "summary": "インド・アラビア数字と位取り記数法をヨーロッパに紹介した。",
+      "title": "フィボナッチ『算盤の書』",
+      "year": 1202,
+      "year_label": "1202年"
+    },
+    {
+      "id": "cardano-ars-magna",
+      "region": "イタリア",
+      "source": {
+        "name": "MacTutor, Girolamo Cardano",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cardan/"
+      },
+      "summary": "三次・四次方程式の解の公式を出版。虚数の計算への言及を含む。",
+      "title": "カルダーノ『アルス・マグナ』",
+      "year": 1545,
+      "year_label": "1545年"
+    },
+    {
+      "id": "descartes-geometrie",
+      "region": "フランス",
+      "source": {
+        "name": "MacTutor, René Descartes",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/"
+      },
+      "summary": "座標を用いて幾何を代数化する解析幾何学の提示。",
+      "title": "デカルト『幾何学』",
+      "year": 1637,
+      "year_label": "1637年"
+    },
+    {
+      "id": "fermat-last-theorem-note",
+      "region": "フランス",
+      "source": {
+        "name": "MacTutor, Pierre de Fermat",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/"
+      },
+      "summary": "ディオファントス『算術』の余白に、n>2で x^n+y^n=z^n の正整数解が無い旨の書き込み。証明は1995年まで待った。",
+      "title": "フェルマーの最終定理の書き込み",
+      "year": 1637,
+      "year_label": "1637年頃"
+    },
+    {
+      "id": "newton-principia",
+      "region": "イングランド",
+      "source": {
+        "name": "MacTutor, Isaac Newton",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/"
+      },
+      "summary": "万有引力と運動法則を数学的に展開。微積分法の公刊はライプニッツが先行した（1684年）。",
+      "title": "ニュートン『プリンキピア』",
+      "year": 1687,
+      "year_label": "1687年"
+    },
+    {
+      "id": "euler-introductio",
+      "region": "スイス",
+      "source": {
+        "name": "MacTutor, Leonhard Euler",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/"
+      },
+      "summary": "関数概念を中心に解析学を再編。e、i、πの記号の普及に寄与した。",
+      "title": "オイラー『無限解析入門』",
+      "year": 1748,
+      "year_label": "1748年"
+    },
+    {
+      "id": "gauss-disquisitiones",
+      "region": "ドイツ",
+      "source": {
+        "name": "MacTutor, Johann Carl Friedrich Gauss",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/"
+      },
+      "summary": "合同式の記法と二次剰余の相互法則の証明など、近代整数論の出発点。",
+      "title": "ガウス『数論研究』",
+      "year": 1801,
+      "year_label": "1801年"
+    },
+    {
+      "id": "galois",
+      "region": "フランス",
+      "source": {
+        "name": "MacTutor, Évariste Galois",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+      },
+      "summary": "方程式の可解性を置換群の構造で判定する理論。原稿は死後1846年に出版された。",
+      "title": "ガロアの群論",
+      "year": 1832,
+      "year_label": "1832年"
+    },
+    {
+      "id": "riemann-hypothesis",
+      "region": "ドイツ",
+      "source": {
+        "name": "MacTutor, Georg Friedrich Bernhard Riemann",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/"
+      },
+      "summary": "ゼータ関数の零点と素数分布を結び付け、リーマン予想を提示した。",
+      "title": "リーマン「与えられた数より小さい素数の個数について」",
+      "year": 1859,
+      "year_label": "1859年"
+    },
+    {
+      "id": "cantor-set-theory",
+      "region": "ドイツ",
+      "source": {
+        "name": "MacTutor, Georg Ferdinand Ludwig Philipp Cantor",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cantor/"
+      },
+      "summary": "実数の非可算性の証明など、無限集合の濃度比較を始めた。",
+      "title": "カントールの集合論",
+      "year": 1874,
+      "year_label": "1874年"
+    },
+    {
+      "id": "hilbert-problems",
+      "region": "ドイツ",
+      "source": {
+        "name": "MacTutor, David Hilbert",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hilbert/"
+      },
+      "summary": "パリの国際数学者会議で提示された未解決問題集。20世紀数学の方向を大きく規定した。",
+      "title": "ヒルベルトの23の問題",
+      "year": 1900,
+      "year_label": "1900年"
+    },
+    {
+      "id": "godel-incompleteness",
+      "region": "オーストリア",
+      "source": {
+        "name": "MacTutor, Kurt Gödel",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Godel/"
+      },
+      "summary": "十分に強い無矛盾な形式体系には、証明も反証もできない命題が存在する事を示した。",
+      "title": "ゲーデルの不完全性定理",
+      "year": 1931,
+      "year_label": "1931年"
+    },
+    {
+      "id": "turing-computability",
+      "region": "イングランド",
+      "source": {
+        "name": "MacTutor, Alan Mathison Turing",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/"
+      },
+      "summary": "チューリングマシンによる計算可能性の定式化と、停止問題の決定不能性。",
+      "title": "チューリング「計算可能数について」",
+      "year": 1936,
+      "year_label": "1936年"
+    },
+    {
+      "id": "wiles-fermat",
+      "region": "イングランド",
+      "source": {
+        "name": "MacTutor, Andrew John Wiles",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wiles/"
+      },
+      "summary": "テイラーとの共同論文で谷山・志村予想の特殊ケースを証明し、フェルマーの最終定理を解決した。",
+      "title": "ワイルズによるフェルマーの最終定理の証明",
+      "year": 1995,
+      "year_label": "1995年"
+    }
+  ],
+  "title": "数学史年表"
+}

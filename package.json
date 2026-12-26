@@ -1,0 +1,13 @@
+{
+    "engines": {
+        "node": ">=20"
+    },
+    "name": "math-test",
+    "private": true,
+    "scripts": {
+        "build": "node scripts/build.mjs",
+        "check": "node --test && node scripts/build.mjs",
+        "test": "node --test"
+    },
+    "type": "module"
+}
