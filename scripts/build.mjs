@@ -7,7 +7,7 @@ const esc = (s) =>
 const rows = data.events
   .map(
     (e) => `      <tr id="${esc(e.id)}">
-        <td>${esc(e.year_label)}</td>
+        <td>${esc(e.date_range)}<br><small>${esc(e.dating_basis)}</small></td>
         <td>${esc(e.title)}</td>
         <td>${esc(e.region)}</td>
         <td>${esc(e.summary)}</td>

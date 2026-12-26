@@ -1,5 +1,5 @@
 {
-  "description": "古代から現代までの数学史を、出典付きの構造化データとして整理する。各項目は検証可能な出典URLを持つ。",
+  "description": "西暦1900年以前、まず古代にフォーカスする数学史年表。西洋に限定せず、中国・インド・イスラム世界・日本等を含む。客観的な事実のみを出典付きで整理し、解釈・評価・物語的な脚色は入れない。年代は範囲と根拠を区別して示す。",
   "events": [
     {
       "id": "ishango-bone",
@@ -8,10 +8,12 @@
         "name": "UNESCO Portal to the Heritage of Astronomy, Ishango bone",
         "url": "https://web.astronomicalheritage.net/show-entity?identity=4&idsubentity=1"
       },
-      "summary": "現在のコンゴ民主共和国で発見された骨器に刻み目があり、数の記録の最古級の例とされる。年代と解釈には幅がある。",
+      "summary": "現在のコンゴ民主共和国イシャンゴで発見された骨器。表面に刻み目が列をなして刻まれている。刻み目の意味については複数の解釈が提示されている。",
       "title": "イシャンゴの骨",
       "year": -20000,
-      "year_label": "紀元前20000年頃"
+      "year_label": "紀元前20000年頃",
+      "date_range": "紀元前20000年頃（推定に幅あり）",
+      "dating_basis": "遺跡の年代測定に基づく推定"
     },
     {
       "id": "plimpton-322",
@@ -20,10 +22,12 @@
         "name": "UNSW, Written in stone: world's first trigonometry revealed in ancient Babylonian tablet",
         "url": "https://www.unsw.edu.au/news/2017/08/written-in-stone--world-s-first-trigonometry-revealed-in-ancient"
       },
-      "summary": "楔形文字の粘土板にピタゴラス数の組に相当する数表が記されている。用途の解釈は研究者間で分かれる。",
+      "summary": "楔形文字の粘土板。4列15行の数表が記され、第2・3列の数はピタゴラス数の組をなす。用途については解釈が分かれる。",
       "title": "プリンプトン322",
       "year": -1800,
-      "year_label": "紀元前1800年頃"
+      "year_label": "紀元前1800年頃",
+      "date_range": "紀元前1822–1762年頃",
+      "dating_basis": "書体・形式に基づく成立年代の推定"
     },
     {
       "id": "rhind-papyrus",
@@ -32,10 +36,12 @@
         "name": "British Museum, Rhind mathematical papyrus",
         "url": "https://www.britishmuseum.org/collection/object/Y_EA10057"
       },
-      "summary": "算術・代数・幾何の問題集。円の面積の近似などを含む。",
+      "summary": "84題の問題と表を含む数学書。分数の計算、面積・体積の問題等を扱う。",
       "title": "リンド数学パピルス",
       "year": -1550,
-      "year_label": "紀元前1550年頃"
+      "year_label": "紀元前1550年頃",
+      "date_range": "紀元前1550年頃",
+      "dating_basis": "写本自体の年代。原典は中王国時代とされる"
     },
     {
       "id": "pythagoras",
@@ -44,10 +50,12 @@
         "name": "MacTutor, Pythagoras of Samos",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/"
       },
-      "summary": "数の比と音楽・宇宙の調和を結び付ける学派。ピタゴラスの定理の証明の帰属は後世の伝承に依る部分が大きい。",
+      "summary": "ピタゴラスとその学派に関する記録は後世の文献に依る。数の比と音程の対応が伝えられている。",
       "title": "ピタゴラス派",
       "year": -530,
-      "year_label": "紀元前530年頃"
+      "year_label": "紀元前530年頃",
+      "date_range": "紀元前570–495年頃（生涯）",
+      "dating_basis": "後世の伝承に基づく推定"
     },
     {
       "id": "euclid-elements",
@@ -56,10 +64,12 @@
         "name": "MacTutor, Euclid of Alexandria",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
       },
-      "summary": "定義・公準・公理から命題を演繹する公理的方法の原型。全13巻。",
+      "summary": "全13巻。定義・公準・公理を置き、命題を演繹する形式で幾何学と数論を扱う。",
       "title": "ユークリッド『原論』",
       "year": -300,
-      "year_label": "紀元前300年頃"
+      "year_label": "紀元前300年頃",
+      "date_range": "紀元前300年頃",
+      "dating_basis": "成立年代の推定。最古の写本は後世の物"
     },
     {
       "id": "archimedes",
@@ -68,10 +78,12 @@
         "name": "MacTutor, Archimedes of Syracuse",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/"
       },
-      "summary": "取り尽くし法により円周率の近似、放物線の求積、球と円柱の体積比を得た。",
+      "summary": "取り尽くし法を用いた著作が残る。円周率について 223/71 < π < 22/7 の評価を与えた。",
       "title": "アルキメデスの求積",
       "year": -250,
-      "year_label": "紀元前250年頃"
+      "year_label": "紀元前250年頃",
+      "date_range": "紀元前287–212年頃（生涯）",
+      "dating_basis": "伝承に基づく推定"
     },
     {
       "id": "nine-chapters",
@@ -79,11 +91,13 @@
       "year_label": "100年頃",
       "title": "『九章算術』",
       "region": "中国",
-      "summary": "方程式の解法（消去法に相当）、負の数の扱い、正負術などを含む中国数学の古典。成立年代には幅がある。",
+      "summary": "全9章、246題。方程式の消去に相当する手順、負の数の加減規則、正負術を含む。",
       "source": {
         "name": "MacTutor, Nine Chapters on the Mathematical Art",
         "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/"
-      }
+      },
+      "date_range": "紀元前1世紀–紀元後1世紀頃",
+      "dating_basis": "成立年代の推定。現存テキストは3世紀の注釈付き"
     },
     {
       "id": "diophantus",
@@ -92,10 +106,12 @@
         "name": "MacTutor, Diophantus of Alexandria",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/"
       },
-      "summary": "不定方程式の有理数解を扱う問題集。後世のフェルマーの最終定理の契機となった。",
+      "summary": "『算術』は不定方程式の有理数解を求める問題集。現存する巻数は伝承により異なる。",
       "title": "ディオファントス『算術』",
       "year": 250,
-      "year_label": "250年頃"
+      "year_label": "250年頃",
+      "date_range": "3世紀頃",
+      "dating_basis": "生涯年代の推定"
     },
     {
       "id": "aryabhata",
@@ -104,10 +120,12 @@
         "name": "MacTutor, Aryabhata the Elder",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
       },
-      "summary": "天文学と数学の書。円周率の近似、正弦表、一次不定方程式の解法を含む。",
+      "summary": "『アーリヤバティーヤ』は天文学と数学を扱う。円周率として 62832/20000 = 3.1416 を与えた。",
       "title": "アーリヤバタ『アーリヤバティーヤ』",
       "year": 499,
-      "year_label": "499年"
+      "year_label": "499年",
+      "date_range": "499年",
+      "dating_basis": "著者自身が記した年代に基づく"
     },
     {
       "id": "brahmagupta",
@@ -116,10 +134,12 @@
         "name": "MacTutor, Brahmagupta",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
       },
-      "summary": "零と負の数の演算規則を明示した最古級の文献。",
+      "summary": "『ブラーフマ・スプタ・シッダーンタ』に零と負の数の演算規則が記されている。",
       "title": "ブラフマグプタ『ブラーフマ・スプタ・シッダーンタ』",
       "year": 628,
-      "year_label": "628年"
+      "year_label": "628年",
+      "date_range": "628年",
+      "dating_basis": "著書の成立年として伝えられる"
     },
     {
       "id": "al-khwarizmi",
@@ -128,10 +148,12 @@
         "name": "MacTutor, Abu Ja'far Muhammad ibn Musa Al-Khwarizmi",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
       },
-      "summary": "一次・二次方程式の解法を体系化。「代数（algebra）」と「算法（algorithm）」の語源。",
+      "summary": "『代数学の書』は一次・二次方程式を6類型に分けて解法を示す。「代数」「算法」の語源はこの著者と書名に由来する。",
       "title": "フワーリズミー『代数学の書』",
       "year": 830,
-      "year_label": "830年頃"
+      "year_label": "830年頃",
+      "date_range": "830年頃",
+      "dating_basis": "成立年代の推定"
     },
     {
       "id": "omar-khayyam",
@@ -139,11 +161,13 @@
       "year_label": "1070年頃",
       "title": "オマル・ハイヤームの三次方程式",
       "region": "イスラーム世界",
-      "summary": "三次方程式を円錐曲線の交点として幾何学的に解く分類を行った。",
+      "summary": "三次方程式を円錐曲線の交点で解く方法を分類した著作が残る。",
       "source": {
         "name": "MacTutor, Omar Khayyam",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/"
-      }
+      },
+      "date_range": "1070年頃",
+      "dating_basis": "成立年代の推定"
     },
     {
       "id": "fibonacci-liber-abaci",
@@ -152,10 +176,12 @@
         "name": "MacTutor, Leonardo Pisano Fibonacci",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/"
       },
-      "summary": "インド・アラビア数字と位取り記数法をヨーロッパに紹介した。",
+      "summary": "インド・アラビア数字と位取り記数法による計算を扱う書。兎の繁殖の問題でフィボナッチ数列が現れる。",
       "title": "フィボナッチ『算盤の書』",
       "year": 1202,
-      "year_label": "1202年"
+      "year_label": "1202年",
+      "date_range": "1202年",
+      "dating_basis": "初版の年。現存は1228年の改訂版写本"
     },
     {
       "id": "cardano-ars-magna",
@@ -164,10 +190,12 @@
         "name": "MacTutor, Girolamo Cardano",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cardan/"
       },
-      "summary": "三次・四次方程式の解の公式を出版。虚数の計算への言及を含む。",
+      "summary": "三次・四次方程式の解の公式を収録する。タルタリア、フェラーリの結果を含む。",
       "title": "カルダーノ『アルス・マグナ』",
       "year": 1545,
-      "year_label": "1545年"
+      "year_label": "1545年",
+      "date_range": "1545年",
+      "dating_basis": "出版年"
     },
     {
       "id": "descartes-geometrie",
@@ -176,10 +204,12 @@
         "name": "MacTutor, René Descartes",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/"
       },
-      "summary": "座標を用いて幾何を代数化する解析幾何学の提示。",
+      "summary": "『方法序説』の付録として出版。座標を用いて曲線を方程式で表す方法を示す。",
       "title": "デカルト『幾何学』",
       "year": 1637,
-      "year_label": "1637年"
+      "year_label": "1637年",
+      "date_range": "1637年",
+      "dating_basis": "出版年"
     },
     {
       "id": "fermat-last-theorem-note",
@@ -188,10 +218,12 @@
         "name": "MacTutor, Pierre de Fermat",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/"
       },
-      "summary": "ディオファントス『算術』の余白に、n>2で x^n+y^n=z^n の正整数解が無い旨の書き込み。証明は1995年まで待った。",
+      "summary": "ディオファントス『算術』の余白への書き込みとして伝えられる。n>2 の場合に x^n+y^n=z^n の正整数解が無い旨が記されていたとされる。",
       "title": "フェルマーの最終定理の書き込み",
       "year": 1637,
-      "year_label": "1637年頃"
+      "year_label": "1637年頃",
+      "date_range": "1637年頃",
+      "dating_basis": "書き込み年代の推定。公表は1670年の息子による出版"
     },
     {
       "id": "seki-takakazu",
@@ -199,11 +231,13 @@
       "year_label": "1683年",
       "title": "関孝和の行列式と円理",
       "region": "日本",
-      "summary": "和算の大家。行列式の概念、円周率の近似、ベルヌーイ数に相当する結果で知られる。",
+      "summary": "行列式に相当する概念、円周率の近似計算等の結果が著作に残る。",
       "source": {
         "name": "MacTutor, Takakazu Seki",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Seki/"
-      }
+      },
+      "date_range": "1642–1708年（生涯）",
+      "dating_basis": "生涯年代。1683年は『解伏題之法』の年"
     },
     {
       "id": "newton-principia",
@@ -212,10 +246,12 @@
         "name": "MacTutor, Isaac Newton",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/"
       },
-      "summary": "万有引力と運動法則を数学的に展開。微積分法の公刊はライプニッツが先行した（1684年）。",
+      "summary": "運動法則と万有引力を数学的に展開する。微積分法の公刊はライプニッツが1684年に先行した。",
       "title": "ニュートン『プリンキピア』",
       "year": 1687,
-      "year_label": "1687年"
+      "year_label": "1687年",
+      "date_range": "1687年",
+      "dating_basis": "出版年"
     },
     {
       "id": "bernoulli-ars-conjectandi",
@@ -223,11 +259,13 @@
       "year_label": "1713年",
       "title": "ヤコブ・ベルヌーイ『推測術』",
       "region": "スイス",
-      "summary": "大数の弱法則の証明を含む確率論の古典。死後出版。",
+      "summary": "確率論を扱う書。大数の弱法則に相当する命題の証明を含む。死後出版。",
       "source": {
         "name": "MacTutor, Jacob Bernoulli",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Jacob/"
-      }
+      },
+      "date_range": "1713年",
+      "dating_basis": "死後出版年"
     },
     {
       "id": "euler-introductio",
@@ -236,10 +274,12 @@
         "name": "MacTutor, Leonhard Euler",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/"
       },
-      "summary": "関数概念を中心に解析学を再編。e、i、πの記号の普及に寄与した。",
+      "summary": "全2巻。関数、指数関数・対数関数、無限級数等を扱う。",
       "title": "オイラー『無限解析入門』",
       "year": 1748,
-      "year_label": "1748年"
+      "year_label": "1748年",
+      "date_range": "1748年",
+      "dating_basis": "出版年"
     },
     {
       "id": "gauss-disquisitiones",
@@ -248,10 +288,12 @@
         "name": "MacTutor, Johann Carl Friedrich Gauss",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/"
       },
-      "summary": "合同式の記法と二次剰余の相互法則の証明など、近代整数論の出発点。",
+      "summary": "合同式の記法を導入し、二次剰余の相互法則の証明等を含む。",
       "title": "ガウス『数論研究』",
       "year": 1801,
-      "year_label": "1801年"
+      "year_label": "1801年",
+      "date_range": "1801年",
+      "dating_basis": "出版年"
     },
     {
       "id": "fourier-heat",
@@ -259,11 +301,13 @@
       "year_label": "1822年",
       "title": "フーリエ『熱の解析的理論』",
       "region": "フランス",
-      "summary": "任意の関数を三角級数で表すという主張と熱伝導方程式の解法。フーリエ解析の出発点。",
+      "summary": "熱伝導方程式と、その解としての三角級数展開を扱う。",
       "source": {
         "name": "MacTutor, Jean Baptiste Joseph Fourier",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/"
-      }
+      },
+      "date_range": "1822年",
+      "dating_basis": "出版年"
     },
     {
       "id": "lobachevsky-geometry",
@@ -271,11 +315,13 @@
       "year_label": "1829年",
       "title": "ロバチェフスキーの非ユークリッド幾何学",
       "region": "ロシア",
-      "summary": "平行線公準を否定した幾何学を公刊。ボヤイも独立に1832年に発表した。",
+      "summary": "平行線公準を置き換えた幾何学を1829年に公刊した。ボヤイは独立に1832年に発表した。",
       "source": {
         "name": "MacTutor, Nikolai Ivanovich Lobachevsky",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lobachevsky/"
-      }
+      },
+      "date_range": "1829年",
+      "dating_basis": "公刊年"
     },
     {
       "id": "galois",
@@ -284,10 +330,12 @@
         "name": "MacTutor, Évariste Galois",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
       },
-      "summary": "方程式の可解性を置換群の構造で判定する理論。原稿は死後1846年に出版された。",
+      "summary": "方程式の可解性と置換群の関係を扱う原稿を残した。原稿は1846年に出版された。",
       "title": "ガロアの群論",
       "year": 1832,
-      "year_label": "1832年"
+      "year_label": "1832年",
+      "date_range": "1832年（没年）",
+      "dating_basis": "原稿は死後1846年に出版"
     },
     {
       "id": "boolean-algebra",
@@ -295,11 +343,13 @@
       "year_label": "1854年",
       "title": "ブール『思考の法則の探究』",
       "region": "イングランド",
-      "summary": "論理を代数として扱うブール代数の提示。後の計算機回路設計の基礎。",
+      "summary": "論理演算を代数として扱う体系を示す書。",
       "source": {
         "name": "MacTutor, George Boole",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Boole/"
-      }
+      },
+      "date_range": "1854年",
+      "dating_basis": "出版年"
     },
     {
       "id": "riemann-hypothesis",
@@ -308,10 +358,12 @@
         "name": "MacTutor, Georg Friedrich Bernhard Riemann",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/"
       },
-      "summary": "ゼータ関数の零点と素数分布を結び付け、リーマン予想を提示した。",
+      "summary": "ゼータ関数の零点の分布に関する予想を提示した論文。素数の個数関数の表示式を含む。",
       "title": "リーマン「与えられた数より小さい素数の個数について」",
       "year": 1859,
-      "year_label": "1859年"
+      "year_label": "1859年",
+      "date_range": "1859年",
+      "dating_basis": "講演・論文の年"
     },
     {
       "id": "cantor-set-theory",
@@ -320,10 +372,12 @@
         "name": "MacTutor, Georg Ferdinand Ludwig Philipp Cantor",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cantor/"
       },
-      "summary": "実数の非可算性の証明など、無限集合の濃度比較を始めた。",
+      "summary": "実数全体が可算でない事を示す論文を発表した。",
       "title": "カントールの集合論",
       "year": 1874,
-      "year_label": "1874年"
+      "year_label": "1874年",
+      "date_range": "1874年",
+      "dating_basis": "論文の年"
     },
     {
       "id": "hilbert-problems",
@@ -332,118 +386,12 @@
         "name": "MacTutor, David Hilbert",
         "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hilbert/"
       },
-      "summary": "パリの国際数学者会議で提示された未解決問題集。20世紀数学の方向を大きく規定した。",
+      "summary": "パリの国際数学者会議で23の問題を提示した。",
       "title": "ヒルベルトの23の問題",
       "year": 1900,
-      "year_label": "1900年"
-    },
-    {
-      "id": "ramanujan",
-      "year": 1913,
-      "year_label": "1913年",
-      "title": "ラマヌジャンの手紙",
-      "region": "インド",
-      "summary": "ハーディへ送った手紙が契機となりケンブリッジへ渡った。分割数・保型形式などで多数の公式を残した。",
-      "source": {
-        "name": "MacTutor, Srinivasa Ramanujan",
-        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/"
-      }
-    },
-    {
-      "id": "noether-theorem",
-      "year": 1918,
-      "year_label": "1918年",
-      "title": "ネーターの定理",
-      "region": "ドイツ",
-      "summary": "物理法則の対称性と保存則の対応を証明。抽象代数学でも中心的な業績を残した。",
-      "source": {
-        "name": "MacTutor, Emmy Noether",
-        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
-      }
-    },
-    {
-      "id": "von-neumann-game-theory",
-      "year": 1928,
-      "year_label": "1928年",
-      "title": "フォン・ノイマンのミニマックス定理",
-      "region": "ハンガリー",
-      "summary": "二人零和ゲームのミニマックス定理を証明し、ゲーム理論を数学として定式化した。",
-      "source": {
-        "name": "MacTutor, John von Neumann",
-        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Von_Neumann/"
-      }
-    },
-    {
-      "id": "godel-incompleteness",
-      "region": "オーストリア",
-      "source": {
-        "name": "MacTutor, Kurt Gödel",
-        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Godel/"
-      },
-      "summary": "十分に強い無矛盾な形式体系には、証明も反証もできない命題が存在する事を示した。",
-      "title": "ゲーデルの不完全性定理",
-      "year": 1931,
-      "year_label": "1931年"
-    },
-    {
-      "id": "turing-computability",
-      "region": "イングランド",
-      "source": {
-        "name": "MacTutor, Alan Mathison Turing",
-        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/"
-      },
-      "summary": "チューリングマシンによる計算可能性の定式化と、停止問題の決定不能性。",
-      "title": "チューリング「計算可能数について」",
-      "year": 1936,
-      "year_label": "1936年"
-    },
-    {
-      "id": "shannon-information",
-      "year": 1948,
-      "year_label": "1948年",
-      "title": "シャノン「通信の数学的理論」",
-      "region": "アメリカ",
-      "summary": "エントロピーと通信路容量を定義し、情報理論を創設した。",
-      "source": {
-        "name": "MacTutor, Claude Elwood Shannon",
-        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Shannon/"
-      }
-    },
-    {
-      "id": "four-color-theorem",
-      "year": 1976,
-      "year_label": "1976年",
-      "title": "四色定理の計算機支援証明",
-      "region": "アメリカ",
-      "summary": "アッペルとハーケンが計算機による場合分けを含む証明を発表した。",
-      "source": {
-        "name": "MacTutor, Kenneth Appel",
-        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Appel/"
-      }
-    },
-    {
-      "id": "wiles-fermat",
-      "region": "イングランド",
-      "source": {
-        "name": "MacTutor, Andrew John Wiles",
-        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wiles/"
-      },
-      "summary": "テイラーとの共同論文で谷山・志村予想の特殊ケースを証明し、フェルマーの最終定理を解決した。",
-      "title": "ワイルズによるフェルマーの最終定理の証明",
-      "year": 1995,
-      "year_label": "1995年"
-    },
-    {
-      "id": "perelman-poincare",
-      "year": 2003,
-      "year_label": "2003年",
-      "title": "ペレルマンのポアンカレ予想解決",
-      "region": "ロシア",
-      "summary": "リッチフローによる幾何化予想の証明をプレプリントで公表。検証を経て認められた。",
-      "source": {
-        "name": "MacTutor, Grigori Perelman",
-        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Perelman/"
-      }
+      "year_label": "1900年",
+      "date_range": "1900年",
+      "dating_basis": "講演の年"
     }
   ],
   "title": "数学史年表"

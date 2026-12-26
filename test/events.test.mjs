@@ -39,3 +39,14 @@ test("year_label agrees with sign of year", () => {
     else assert.ok(!e.year_label.includes("紀元前"), e.id);
   }
 });
+
+test("scope is year <= 1900", () => {
+  for (const e of events) assert.ok(e.year <= 1900, e.id);
+});
+
+test("every event has date_range and dating_basis", () => {
+  for (const e of events) {
+    assert.ok(typeof e.date_range === "string" && e.date_range.length > 0, e.id);
+    assert.ok(typeof e.dating_basis === "string" && e.dating_basis.length > 0, e.id);
+  }
+});
