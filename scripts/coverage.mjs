@@ -31,7 +31,14 @@ const people = [
   "Riemann", "Dedekind", "Klein", "Cantor", "Frege", "Peano", "Poincaré",
   "Hilbert", "Sophie Germain", "Wantzel", "Kummer", "Chebyshev",
   "Hermite", "Lindemann", "Mersenne", "Harriot", "Oughtred", "Stirling",
-  "Laplace", "Bernoulli",
+  "Laplace", "Bernoulli", "Thales", "Archytas", "Theaetetus", "Menaechmus", "Dinostratus",
+  "Eratosthenes", "Nicomachus", "Zhang Heng", "Wang Xiaotong", "Yi Xing",
+  "Mahavira", "Gerbert", "Ibn Yunus", "al-Karaji", "al-Zarqali", "Hemachandra",
+  "al-Samawal", "Dresden Codex", "Nilakantha", "Harriot", "Mersenne",
+  "Daniel Bernoulli", "Stirling", "Laplace", "Fourier", "Poisson", "Weierstrass",
+  "Heine", "Bolzano", "Abel", "Sturm", "Liouville", "Serret", "Jordan",
+  "Sylvester", "Maxwell", "Gibbs", "Heaviside", "Kronecker", "Minkowski",
+  "Hadamard", "de la Vallée Poussin",
 ];
 
 const timeline = readdirSync("timeline")

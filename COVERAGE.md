@@ -10,12 +10,12 @@ the script as coverage extends. Do not remove names to make it pass.
 | Philolaus | 2 | 0 |
 | Hippocrates of Chios | 3 | 1 |
 | Plato | 6 | 1 |
-| Eudoxus | 6 | 1 |
+| Eudoxus | 7 | 1 |
 | Aristotle | 4 | 1 |
 | Autolycus | 3 | 1 |
 | Euclid | 35 | 3 |
 | Aristarchus | 3 | 1 |
-| Archimedes | 5 | 1 |
+| Archimedes | 6 | 1 |
 | Eratosthenes | 4 | 1 |
 | Apollonius | 5 | 1 |
 | Hipparchus | 4 | 1 |
@@ -25,10 +25,10 @@ the script as coverage extends. Do not remove names to make it pass.
 | Nicomachus | 5 | 1 |
 | Ptolemy | 17 | 1 |
 | Diophantus | 4 | 1 |
-| Pappus | 4 | 1 |
+| Pappus | 7 | 1 |
 | Theon | 7 | 1 |
 | Hypatia | 1 | 0 |
-| Proclus | 4 | 1 |
+| Proclus | 5 | 1 |
 | Liu Hui | 5 | 1 |
 | Zu Chongzhi | 3 | 1 |
 | Zhang Qiujian | 2 | 1 |
@@ -73,7 +73,7 @@ the script as coverage extends. Do not remove names to make it pass.
 | Viète | 3 | 1 |
 | Napier | 3 | 1 |
 | Kepler | 3 | 1 |
-| Descartes | 6 | 1 |
+| Descartes | 7 | 1 |
 | Fermat | 18 | 3 |
 | Galileo | 2 | 1 |
 | Pascal | 5 | 1 |
@@ -93,13 +93,13 @@ the script as coverage extends. Do not remove names to make it pass.
 | Monge | 3 | 1 |
 | Gauss | 5 | 1 |
 | Cauchy | 4 | 1 |
-| Fourier | 4 | 1 |
+| Fourier | 6 | 1 |
 | Abel | 8 | 1 |
 | Green | 3 | 1 |
 | Lobachevsky | 4 | 1 |
 | Bolyai | 4 | 0 |
 | Jacobi | 7 | 1 |
-| Galois | 3 | 1 |
+| Galois | 4 | 1 |
 | Dirichlet | 4 | 1 |
 | Binet | 6 | 1 |
 | Hamilton | 6 | 1 |
@@ -107,9 +107,9 @@ the script as coverage extends. Do not remove names to make it pass.
 | Boole | 4 | 1 |
 | Cayley | 4 | 1 |
 | Riemann | 7 | 1 |
-| Dedekind | 5 | 1 |
+| Dedekind | 8 | 1 |
 | Klein | 4 | 1 |
-| Cantor | 3 | 1 |
+| Cantor | 6 | 1 |
 | Frege | 2 | 1 |
 | Peano | 2 | 1 |
 | Poincaré | 4 | 1 |
@@ -126,3 +126,45 @@ the script as coverage extends. Do not remove names to make it pass.
 | Stirling | 1 | 0 |
 | Laplace | 1 | 0 |
 | Bernoulli | 11 | 1 |
+| Thales | 1 | 0 |
+| Archytas | 2 | 0 |
+| Theaetetus | 5 | 0 |
+| Menaechmus | 4 | 1 |
+| Dinostratus | 3 | 1 |
+| Eratosthenes | 4 | 1 |
+| Nicomachus | 5 | 1 |
+| Zhang Heng | 2 | 1 |
+| Wang Xiaotong | 2 | 1 |
+| Yi Xing | 3 | 1 |
+| Mahavira | 2 | 1 |
+| Gerbert | 2 | 1 |
+| Ibn Yunus | 3 | 1 |
+| al-Karaji | 3 | 1 |
+| al-Zarqali | 2 | 1 |
+| Hemachandra | 2 | 1 |
+| al-Samawal | 2 | 1 |
+| Dresden Codex | 3 | 1 |
+| Nilakantha | 4 | 1 |
+| Harriot | 1 | 0 |
+| Mersenne | 2 | 0 |
+| Daniel Bernoulli | 2 | 0 |
+| Stirling | 1 | 0 |
+| Laplace | 1 | 0 |
+| Fourier | 6 | 1 |
+| Poisson | 1 | 0 |
+| Weierstrass | 9 | 1 |
+| Heine | 4 | 0 |
+| Bolzano | 5 | 1 |
+| Abel | 8 | 1 |
+| Sturm | 7 | 1 |
+| Liouville | 5 | 0 |
+| Serret | 1 | 0 |
+| Jordan | 3 | 1 |
+| Sylvester | 2 | 0 |
+| Maxwell | 6 | 1 |
+| Gibbs | 2 | 0 |
+| Heaviside | 2 | 0 |
+| Kronecker | 6 | 1 |
+| Minkowski | 5 | 1 |
+| Hadamard | 1 | 0 |
+| de la Vallée Poussin | 1 | 0 |
